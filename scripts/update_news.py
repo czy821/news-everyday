@@ -760,6 +760,11 @@ def main():
     now_cn = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8)))
     today_str = now_cn.strftime("%Y-%m-%d")
 
+    event_name = os.environ.get("GITHUB_EVENT_NAME", "").strip()
+    if event_name == "schedule" and now_cn.hour < 11 and not dry_run:
+        print(f"[SKIP] Current Beijing time is {now_cn.strftime('%H:%M')} (< 11:00). Waiting for noon window.")
+        return
+
     prev_num = 330
     prev_cover = ''
     if os.path.exists(EDITION_PATH):
@@ -767,7 +772,6 @@ def main():
             prev = json.load(open(EDITION_PATH, encoding="utf-8"))
             prev_num = int(prev.get("editionNumber", 330))
             prev_cover = str(prev.get("coverImage", ""))
-            event_name = os.environ.get("GITHUB_EVENT_NAME", "").strip()
             if event_name == "schedule" and prev.get("date") == today_str and not dry_run:
                 print(f"[SKIP] Edition for {today_str} is already up to date (prev_num={prev_num}). Skipping duplicate scheduled run.")
                 return
