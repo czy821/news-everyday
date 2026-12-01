@@ -761,9 +761,6 @@ def main():
     today_str = now_cn.strftime("%Y-%m-%d")
 
     event_name = os.environ.get("GITHUB_EVENT_NAME", "").strip()
-    if event_name == "schedule" and now_cn.hour < 11 and not dry_run:
-        print(f"[SKIP] Current Beijing time is {now_cn.strftime('%H:%M')} (< 11:00). Waiting for noon window.")
-        return
 
     prev_num = 330
     prev_cover = ''
