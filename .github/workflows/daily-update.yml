@@ -1,13 +1,6 @@
 name: Daily Noon Briefing Update
 
 on:
-  schedule:
-    # 北京时间 08:17 / 10:17 / 11:42 / 12:17 四次低频错峰触发（避免每小时触发被 GitHub 限频）
-    # 只要当天第一次触发成功，后续触发自动 1 秒跳过，保证每天只更新 1 次、不浪费 API 额度
-    - cron: '17 0 * * *'
-    - cron: '17 2 * * *'
-    - cron: '42 3 * * *'
-    - cron: '17 4 * * *'
   workflow_dispatch:
 
 permissions:
