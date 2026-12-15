@@ -1,35 +1,35 @@
 {
-  "editionNumber": 347,
-  "date": "2026-12-14",
-  "updatedAt": "2026-12-14 12:00",
-  "coverImage": "./assets/covers/cover-ai-tech.jpg",
-  "coverTheme": "AI与硬核科技",
-  "headline": "有人庆生，有人接站，有人按下暂停键",
-  "subtitle": "中午好！苹果要过20岁生日，阿富汗大哥在异乡接站；华盛顿老球场被法官喊停，韩国上班族下班去踢跆拳道。世界有喜有忧，茶馆里慢慢聊。",
+  "editionNumber": 348,
+  "date": "2026-12-15",
+  "updatedAt": "2026-12-15 12:00",
+  "coverImage": "./assets/covers/cover-global.jpg",
+  "coverTheme": "全球视野经典",
+  "headline": "午间万象：世界换新脸，日子慢慢过",
+  "subtitle": "中午好。美国课堂迎来十诫，佛州G20合影空位多；韩国独居和养老钱戳心，无人卡车已送货，欧元要换脸，俄乌停火六天。大事小情，边吃边聊。",
   "articles": [
     {
       "id": "us-1",
       "region": "us",
       "regionLabel": "🇺🇸 美国",
       "scope": "intl",
-      "category": "硬核科技",
+      "category": "社会百态",
       "type": "deep",
       "readMins": 2.5,
-      "date": "2026-12-14",
-      "title": "iPhone要过20岁生日，苹果打算一口气端出智能眼镜和一大把新机",
-      "lead": "你家抽屉里那台旧iPhone还没扔吧？人家苹果已经在琢磨它的下一个20年了。",
-      "enSummary": "Apple is reportedly planning a packed 2027, marking the iPhone's 20th anniversary with smart glasses and a wave of new models.",
+      "date": "2026-12-15",
+      "title": "最高法院“不接招”，十诫就这么进了美国公立学校课堂",
+      "lead": "这两天美国最高法院做了件让不少人瞪大眼睛的事：关于公立学校教室里挂“十诫”的法律，它选择袖手旁观，让法律先这么生效着。",
+      "enSummary": "The Supreme Court declined to block laws in Texas and Louisiana requiring the Ten Commandments in public school classrooms, letting a charged church-state battle play out state by state. In Texas, the displayed version must be the King James translation.",
       "body": [
-        "据科技媒体TechCrunch爆料，苹果准备在2027年搞一场“产品大年”：一边是传闻已久的智能眼镜，一边是多到让人挑花眼的iPhone新机型。原因也不复杂——2027年正好是iPhone诞生20周年，苹果显然想把这个生日办成一场秀。",
-        "眼镜是重头戏。Meta拉着雷朋眼镜抢先跑了好几年，戴上就能拍照、听歌、跟AI聊天，苹果不可能一直看着。业内普遍预期，苹果的版本会把AI助手直接塞进镜框里：认人、翻译、导航、随手拍，抬抬眉毛就能干活。听起来很科幻，但真戴上街，估计先被路人盯的是隐私问题。",
-        "至于“一堆iPhone”，说白了就是苹果在给换机率下滑找解药。手机越来越耐用，大家两三年才换一次，苹果只好把产品线切得更细：便宜的、折叠的、超薄的，总有一款能戳中你的钱包。只是选择变多，纠结也跟着变多。"
+        "很多人原本以为最高法院会出手拦一把，结果大法官们摆摆手：先让得州和路易斯安那州的法律跑着。得州这条更细，教室里挂的必须是钦定版（King James）译文，连用哪个版本都替你规定好了。",
+        "这下最尴尬的是一线老师。墙上多了一块牌子，孩子一抬头就问“老师这是什么意思”“为什么是这个版本”，老师既不能装看不见，又不敢随意解读，一不小心就踩到政教分离那条老红线。",
+        "支持者说这是“找回立国根基”，反对者说这是把宗教请进公共课堂。说白了，这不是一块木牌的事，而是美国吵了两百年的老问题：国家的手，能伸到信仰边上多近。"
       ],
-      "impactOrdinary": "对普通人最直接的影响是：明年换机选择变多，但旧手机更不值钱了；智能眼镜一旦普及，你在咖啡馆、地铁里被人“顺手拍一下”的概率也会变高，隐私争论肯定少不了；当然，新品价格大概率也不便宜。",
-      "impactWorld": "这背后是下一代“计算入口”的争夺战。谁先让用户把设备戴在脸上，谁就掌握了新的流量入口和AI落地场景。对美国来说是科技话语权，对亚洲供应链来说是订单，对各国监管者来说，则是一道关于摄像头与数据的新难题。",
+      "impactOrdinary": "对普通家庭来说，最直接的变化是孩子回家会问一堆关于宗教的问题，家长得临时补课。老师要面对课堂上的敏感提问，学区可能要准备应对投诉和官司；跨州搬家的人还会发现，换个地方，孩子教室墙上挂的东西就完全不一样。",
+      "impactWorld": "美国常把自己当成“政教分离”的样板，如今这块样板出现裂缝，会给欧洲的世俗主义 debate 和全球宗教保守派都递上一句现成的话。更深一层看，当最高法院用“不接招”来处理争议，其实是把文化战争下放到了各州和地方学校董事会——美国社会的分裂，从此更碎、更贴脸。",
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+          "name": "NPR News",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
         }
       ]
     },
@@ -38,24 +38,23 @@
       "region": "us",
       "regionLabel": "🇺🇸 美国",
       "scope": "intl",
-      "category": "民生烟火",
+      "category": "地缘安全",
       "type": "news",
-      "readMins": 1.2,
-      "date": "2026-12-14",
-      "title": "这位阿富汗残奥选手，如今在美国当起了新难民的“接站大哥”",
-      "lead": "他自己2021年才匆匆逃出来，现在却站在机场，给刚落地的人递上第一句“别怕”。",
-      "enSummary": "Paralympian Muhammad Bilal fled Afghanistan in 2021 and now helps resettle refugees arriving in the U.S., telling newcomers they will have plenty of opportunity.",
+      "readMins": 1.5,
+      "date": "2026-12-15",
+      "title": "特朗普把G20搬到佛州自家地盘，可合影里的空位有点多",
+      "lead": "二十国领导人这周齐聚佛罗里达，场面挺大，但今年这张大合影，缺席的人比往年显眼。",
+      "enSummary": "Trump is hosting the G20 summit in Florida, but the gathering opens with notable absences: Saudi Arabia's crown prince is skipping, Putin attends only virtually, and South Africa's president has been barred.",
       "body": [
-        "穆罕默德·比拉尔曾是阿富汗的残奥选手。2021年局势剧变时，他离开了家乡，辗转来到美国。语言不通、身份未定、口袋空空，他说自己最清楚飞机落地那一刻，人心里有多慌。",
-        "如今他换了个角色：帮新到的难民安顿下来。找住处、办手续、教他们怎么坐公交、怎么跟邻居打招呼。他心里明白，自己祖国那本护照在美国如今不太受欢迎，但他不打算让这些影响自己怎么对待新来的人。他的开场白很朴素：“你会在这里有很多机会。”",
-        "这份工作没有聚光灯，倒是很像我们小区里那位热心肠的楼长——谁家搬来了，先敲门送碗热汤。"
+        "沙特王储这次没来，俄罗斯总统普京只肯线上露个脸，南非总统拉马福萨则被特朗普直接挡在门外。一场本该是“大家坐下来谈”的峰会，先在上桌名单上打了一架。",
+        "议题单上排着人工智能等关键话题。有意思的是，东道主一边在自家高尔夫庄园招待客人，一边用谁有资格进门来表态，外交场合活生生开出了“宾客名单即政治”的味道。"
       ],
-      "impactOrdinary": "这事跟普通人的关系，其实就在街角：你所在的城市可能正多出几户新邻居，孩子班上可能多一个不太会说英语的同学。接纳能不能变成融入，靠的往往就是这种“过来人”搭把手。",
-      "impactWorld": "难民安置早已不只是人道议题，也是软实力竞赛。谁能让人才落地生根，谁就多一分口碑；而那些把门关得越来越紧的国家，往往会发现，真正流失的是自己曾经最想留住的人。",
+      "impactOrdinary": "别以为这事离你远。G20谈的AI规则，最后会落进你手机里那些App的使用条款；谈的能源和贸易，会拐个弯出现在油价、海淘价格和机票上。领导人握手还是翻脸，钱包迟早会知道。",
+      "impactWorld": "G20原本是大国协调的最后一个大圆桌，如今更像一场谁嗓门大的秀。当主办方可以凭喜好决定谁进门，多边机制的信用就被一点点掏空，中间国家会更快地学会两头下注、自己找出路。",
       "sources": [
         {
           "name": "NPR News",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan"
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
         }
       ]
     },
@@ -64,24 +63,23 @@
       "region": "us",
       "regionLabel": "🇺🇸 美国",
       "scope": "intl",
-      "category": "社会百态",
+      "category": "硬核科技",
       "type": "news",
-      "readMins": 1.5,
-      "date": "2026-12-14",
-      "title": "总统想翻新华盛顿那座老球场，法官一句“先别动”给按住了",
-      "lead": "周末想去公园遛弯的人可以放心了：挖掘机暂时还开不进去。",
-      "enSummary": "A federal judge issued a preliminary injunction halting the Trump administration's planned redo of Washington's historic East Potomac Park golf course.",
+      "readMins": 1.0,
+      "date": "2026-12-15",
+      "title": "没司机的大型重卡，已经天天给宜家送货了",
+      "lead": "得州一段高速上，现在每天都跑着一辆驾驶室空空的十八轮重卡，车厢里装的是宜家的家具，这不是宣传片，是排好的班次。",
+      "enSummary": "Kodiak AI has begun commercial driverless trucking on Texas public highways, hauling goods daily for Ikea with no human safety operator behind the wheel.",
       "body": [
-        "华盛顿的东波托马克公园球场，是本地人熟悉的老地方——有人在这儿挥杆，有人沿着河边跑步，还有人就爱在草地上晒太阳。特朗普政府原本打算对它动大手术，搞一轮翻新改造，结果被联邦法官一纸初步禁令拦下。",
-        "法官给出的理由，跟这届政府近期的一系列操作有关，简单说就是：先别急着开工，得把程序和法律问题说清楚。这也是总统那套“重振华盛顿”蓝图里最新的一个跟头。",
-        "一边是想让首都“焕然一新”的政治雄心，一边是公共绿地到底归谁的争论。球场没动土，争论倒是先热闹起来了。"
+        "关键点在于“没有安全员”。以前这类测试车上总坐个人随时准备接管方向盘，这次连那个人都撤了，等于把方向盘彻底交给了算法和传感器。",
+        "跑的还是公共高速，拉的是真货，收的是真运费。货运这行最讲成本和时间，一旦无人卡车证明自己更便宜、更少出岔子，账本会比任何宣传都管用。"
       ],
-      "impactOrdinary": "对本地居民来说，最实在的是这块公共绿地暂时还是原样：跑步的照跑，打球的照打，周末遛娃不用绕着工地走。但长期看，改造一旦重启，费用、预约规则、谁能用得起，都可能影响周边居民的日常。",
-      "impactWorld": "这类官司看着是“一个球场的事”，实际是行政权与司法权的又一次过招，也映照出美国城市更新里那条老裂缝：是资本与形象工程优先，还是公共空间优先。它给其他国家的启示很直白——再大的规划，也得先过法律这一关。",
+      "impactOrdinary": "跑长途的司机得认真想想下一步了，短期内是“人机搭配”，长期是岗位重新洗牌。对普通人来说，好处可能在货架和快递上——物流便宜了，东西未必立刻降价，但至少不容易因为找不到司机而卡在半路。",
+      "impactWorld": "无人货运是自动驾驶里最先能算得过账的场景，谁先跑通，谁就握住全球物流的定价权。中美在这条赛道上的较量，会从实验室一路卷到高速公路和港口。",
       "sources": [
         {
-          "name": "NPR News",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
         }
       ]
     },
@@ -90,24 +88,23 @@
       "region": "us",
       "regionLabel": "🇺🇸 美国",
       "scope": "intl",
-      "category": "社会百态",
+      "category": "生态奇趣",
       "type": "fun",
-      "readMins": 0.8,
-      "date": "2026-12-14",
-      "title": "宾州116岁老太太，成了全世界最年长的人，还是十多年来头一个美国人",
-      "lead": "她的年龄，比很多人家里的电线杆都老——而且还活得挺精神。",
-      "enSummary": "Naomi Whitehead of Pennsylvania, aged 116, has been named the world's oldest person, the first American to hold the title in more than a decade.",
+      "readMins": 1.0,
+      "date": "2026-12-15",
+      "title": "宇宙射线来给土地“量体温”，农民和消防员都乐了",
+      "lead": "听起来像科幻片道具，其实是一根埋在地里的传感器，靠天上飞来的宇宙射线，就能知道土壤里到底有多少水。",
+      "enSummary": "Cosmic ray neutron sensors may sound like science fiction, but they are real and can measure soil moisture over wide areas—a big help for farmers in drought and communities recovering from wildfires.",
       "body": [
-        "宾夕法尼亚州的娜奥米·怀特海德今年116岁，被认定为目前在世的全球最年长者。上一次有美国人拿到这个称号，还是十多年前的事。",
-        "她出生的那年，飞机才刚发明没几年，家用电器还属于稀罕物。如今她见证过两次世界大战、登月、互联网，还有智能手机——也就是前面那条新闻里苹果忙着庆祝的那种东西。",
-        "至于长寿秘诀，老太太的说法朴素得让人泄气：好好吃饭，别瞎折腾。听完之后，我默默放下了手里的第三杯咖啡。"
+        "原理不难懂：宇宙射线撞进土壤会撞出一堆中子，土越湿，跑出来的中子就越少。传感器数一数中子，就能倒推这块地渴不渴，还不用满地插探针。",
+        "这技术在抗旱种地和山火后修复上特别吃香：哪块地该浇水、哪片坡还干得冒火，数据一摆，不用靠经验拍脑袋。"
       ],
-      "impactOrdinary": "对普通人来说，这是一条看了会心一笑的新闻，但顺带也提醒人：家里老人的体检、陪伴和医保，才是真正的“长寿硬件”。想活得久，先活得规律。",
-      "impactWorld": "超级百岁老人是全球老龄化研究里最珍贵的样本。他们身上可能有基因、生活方式和环境的线索，对各国应对老龄化社会的医疗与养老体系都有参考价值。人口结构的变化，正在悄悄改写每个国家的账本。",
+      "impactOrdinary": "对吃菜的人来说，这事最终体现在菜价和水果甜不甜上——水浇得准，成本就下来，浪费也少。住在山边的人更该关心，土壤湿度监测得早，山火预警就能早一步。",
+      "impactWorld": "气候越来越极端，谁把“土里有多少水”测得更准，谁在粮食安全和灾害预警上就多一张底牌。这类看着冷门的传感器，正在变成各国农业和气候谈判里的硬通货。",
       "sources": [
         {
           "name": "NPR News",
-          "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116"
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6019128/water-drought-climate-change-cosmic-ray-neutron-sensors"
         }
       ]
     },
@@ -119,21 +116,21 @@
       "category": "地缘安全",
       "type": "deep",
       "readMins": 2.5,
-      "date": "2026-12-14",
-      "title": "九年大牢尘埃落定：韩国前内政部长官为“戒严风波”付清账单",
-      "lead": "韩国最高法院今天上午一锤定音，前行政安全部长官因卷入戒严风波，九年刑期正式敲定——这出连续剧终于播到大结局了。",
-      "enSummary": "South Korea's Supreme Court finalized a nine-year prison sentence for a former interior minister over his role in the martial law episode. The ruling closes a long legal saga that had gripped the country's politics for months.",
+      "date": "2026-12-15",
+      "title": "朝鲜把美韩核磋商当成自家核武库的“加速键”",
+      "lead": "午饭刷到这条消息：朝鲜这回干脆把美韩的核磋商说成了自己加紧造核弹的“正当理由”。",
+      "enSummary": "North Korea said the recent South Korea-U.S. nuclear deterrence talks gave it fresh impetus to expand its nuclear arsenal. Pyongyang is once again turning allied consultations into a justification for its own buildup.",
       "body": [
-        "周一上午，韩国最高法院对前行政安全部长官（相当于内政部长官）作出终审判决，九年有期徒刑维持原判，不再给上诉机会。也就是说，这位曾经坐在青瓦台会议室里的人，接下来要在牢里数日子了。",
-        "事情的核心，是那次震动全国的戒严动作。检方认定他在关键时刻的角色不只是“旁观”，而是实质参与，因此一路从一审打到最高法院。韩国司法界常说“三审制走完才算数”，这次是真的走完了。",
-        "有意思的是，判决书出来的时候，首尔股市那边科技股还在涨，街边汤饭馆里的电视却全在播这条新闻。政治风波进法庭、法庭出结论——韩国人对这套流程熟得不能再熟，但每次还是会放下勺子看两眼。"
+        "12月15日，朝中社发了一通声明，核心意思翻译成大白话就是：你们在那边开会研究怎么防我，我这边正好拿这个当理由，继续加班加点扩充核力量。美韩的核威慑磋商，在平壤嘴里成了自家的“开工令”。",
+        "这套逻辑其实一点不新鲜。多年来，朝鲜一直把美韩联合军演、核磋商框架当成“敌意证据”，然后顺理成章地推进核计划，对外还能补一句“我是被逼的”。结果就是你强我也强、谁都不肯先松手，一轮接一轮地转圈。",
+        "对首尔来说，这是安全账本上又添的一笔：安全离不开美国，可动作太大又怕擦枪走火。谈判桌和发射架之间那点缝隙，越来越窄了。"
       ],
-      "impactOrdinary": "对普通人来说，最直接的是情绪上的“封箱”：过去几个月每隔几周就上一次热搜的戒严话题，终于不用再刷屏了。短期看，政策不确定性下降，市场情绪偏稳；但对经历过那几晚的市民而言，这也是一次关于“权力能被追责到什么程度”的公开课。",
-      "impactWorld": "韩国用司法程序给一场宪政危机收尾，等于向外界示范：盟友的内部政治震荡可以被制度吸收，不必演变成外交断层。对华盛顿和东京来说，这说明首尔的政策连续性仍可预期；对周边国家而言，则是一个观察“民主韧性成本”的样本。",
+      "impactOrdinary": "对韩国普通人来说，最直接的是心里那根弦又紧了一格：股市一有风吹草动就抖三抖，年轻人聊参军、聊买房，话题底下也总压着一层“北边又说话了”的背景音。",
+      "impactWorld": "美韩核磋商机制正把东北亚推向“你强化、我也强化”的螺旋，朝鲜借机把拥核身份越钉越牢，也让日本国内讨论自主核武装的声音多了几分素材，地区安全想回到对话轨道更难了。",
       "sources": [
         {
           "name": "Yonhap News",
-          "url": "https://en.yna.co.kr/view/AEN20261214004751315"
+          "url": "https://en.yna.co.kr/view/AEN20261215000752315"
         }
       ]
     },
@@ -142,24 +139,24 @@
       "region": "kr",
       "regionLabel": "🇰🇷 韩国",
       "scope": "intl",
-      "category": "地缘安全",
+      "category": "社会百态",
       "type": "news",
       "readMins": 1.3,
-      "date": "2026-12-14",
-      "title": "韩美联演不比“多和大”了？韩国准军方一把手想换个玩法",
-      "lead": "韩国联合参谋本部议长提名人金圭夏陆军上将今天放话：跟美国搞联演，不一定非得靠规模和次数撑场面，关键是“方法对、形式对”。",
-      "enSummary": "Army Gen. Kim Gyu-ha, nominee for chairman of South Korea's Joint Chiefs of Staff, said combined drills with the U.S. need not rely on scale or frequency, calling for the right methods and formats for today's security environment.",
+      "date": "2026-12-15",
+      "title": "韩国每三户人家就有一户“一个人过”，37%的数字背后全是日子",
+      "lead": "韩国最新数据出来了：一人户已经占到将近37%，意思是你楼上楼下三家，可能就有一家是一个人吃饭、一个人关灯。",
+      "enSummary": "Single-member households made up nearly 37 percent of all households in South Korea in 2025. The shift is reshaping housing, consumption and welfare policy.",
       "body": [
-        "在人事听证会前的书面答问里，金圭夏把话讲得挺直白：联合演习有没有效果，不取决于出动多少兵、演多少场，而取决于对不对路子。听着像是军事版的“别搞形式主义，讲实效”。",
-        "这话放在当下的背景里挺有分量。朝鲜半岛的威胁形态早就变了——导弹、网络、灰色地带动作，样样都不是靠人多能解决的。所以首尔这边想的是把演习做“精”，而不是做“响”。",
-        "当然，他也强调韩美同盟的底子不能松。说白了就是：姿势可以调整，站位不能挪。"
+        "韩国统计部门15日公布的数据显示，2025年一人户占比逼近37%，也就是差不多每三户里就有一户是独居。这个比例放在东亚，已经算相当扎眼了。",
+        "一人户变多，不全是“我就要自由”这么浪漫。里面既有年轻人推迟结婚、独居打拼，也有大量丧偶或子女在外地的老人。同样是“一个人过”，二十岁和七十岁过的完全是两种人生。",
+        "商家倒是反应很快：小包装菜、单人火锅、迷你洗衣机、一人份电饭煲，货架上一排排摆着。可生活里那些买不到的东西——生病时有人递杯水，房租有人一起分摊——就没那么好解决了。"
       ],
-      "impactOrdinary": "对普通人来说，军演规模变化最容易被误读成“同盟松动”。实际上这类调整通常意味着预算更集中投到高技术装备和实战化训练上，纳税人交的钱花得更“划算”，但也意味着半岛的安全话题还会长期占据新闻头条。",
-      "impactWorld": "韩国若从“规模外交”转向“能力外交”，会让韩美同盟从展示型转向嵌入型——更容易与日本的联合作战体系对接，也更依赖情报与指挥系统的深度融合。这对朝鲜是压力，对中国则是观察美日韩三边军事协作颗粒度的一个窗口。",
+      "impactOrdinary": "日常生活里最明显的就是“小份化”：买菜买小盒、外卖点单人餐、租房挑单间。但独居老人看病没人陪、房租水电一个人全额扛，这些实打实的压力也一起涨了上来。",
+      "impactWorld": "韩国是全球生育率最低的国家之一，一人户比例往上爬，意味着住房供应、消费结构和养老金体系都得跟着重做一遍设计。对同样在老龄化的东亚社会来说，这像一面提前照见的镜子。",
       "sources": [
         {
-          "name": "Korea Times",
-          "url": "https://www.koreatimes.co.kr/southkorea/defense/20261214/jcs-chief-nominee-notes-right-methods-formats-for-combined-drills-with-us?utm_source=rss"
+          "name": "Yonhap News",
+          "url": "https://en.yna.co.kr/view/AEN20261215004800320"
         }
       ]
     },
@@ -168,24 +165,24 @@
       "region": "kr",
       "regionLabel": "🇰🇷 韩国",
       "scope": "intl",
-      "category": "民生烟火",
+      "category": "宏观钱包",
       "type": "news",
-      "readMins": 1.5,
-      "date": "2026-12-14",
-      "title": "房子有了、两口子都上班了，孩子却更少了：韩国新婚夫妻的怪圈",
-      "lead": "韩国官方今天公布一组数据，看得人五味杂陈：新婚夫妻平均孩子数掉到0.6个，双职工和自有房比例反倒一起涨了。",
-      "enSummary": "New data shows South Korean newlyweds had an average of 0.6 children in 2025, slightly down from a year earlier, even as dual-income couples and homeownership rates rose.",
+      "readMins": 1.2,
+      "date": "2026-12-15",
+      "title": "韩国企业退休年金破500万亿韩元，你那份“养老钱”攒够了吗",
+      "lead": "说个跟钱包有关的大数：韩国企业退休年金规模2025年正式突破500万亿韩元，听着挺唬人，摊到每个人头上才是真问题。",
+      "enSummary": "South Korea's corporate retirement pension funds surpassed 500 trillion won in 2025. The milestone highlights rapid asset growth alongside concerns over retirement adequacy.",
       "body": [
-        "统计厅的数字挺扎心：2025年初婚夫妻的平均子女数只有0.6个，比前一年又少了0.01。别小看这零点零几，放在全国尺度上就是成千上万个“还没打算要”的决定。",
-        "另一边，好消息也不是没有——双职工家庭占比在升，买房自住的比例也在升。听着像人生赢家配置，可两样加一起，等于“上班+还贷”把时间表塞满了，生娃这件事就被无限期往后排。",
-        "韩国这些年撒了不少催生补贴，但从这组数据看，钱能解决一部分问题，解决不了“没空”和“不敢”的问题。"
+        "韩国有关部门15日公布，企业退休年金基金规模在2025年突破了500万亿韩元。这个数字年年往上涨，说明“把钱交给制度去攒”这件事，在韩国已经成了主流。",
+        "但规模大不等于每个人兜里都鼓。韩国老人贫困率在发达国家里一直排在前列，很多人干到法定退休年龄，实际能领的钱还是要靠继续打零工补上。年金盘子越滚越大，分配却未必均匀。",
+        "年轻人那边还有另一层焦虑：房价、教育、生活成本一压，能拿出来做长期投资的钱本来就少，收益率一波动，退休账本上的缺口就更明显。"
       ],
-      "impactOrdinary": "对刚结婚的小两口来说，这就是身边真实的选择题：两份工资能撑起房贷，但撑不起托育和加班的双重压力。数据背后是无数家庭在算同一笔账——什么时候生、敢不敢生、生了谁带。",
-      "impactWorld": "韩国是全球生育率最低的国家之一，它踩过的坑基本等于东亚社会的“提前预告片”。新婚家庭生育意愿继续走低，意味着劳动力收缩和养老金压力会更早到来，也会让各国在研究移民、自动化与家庭政策时把韩国当成必读案例。",
+      "impactOrdinary": "对上班族来说，最实在的动作是打开自己的年金账户看一眼：钱投在什么产品上、手续费吃掉多少、退休时大概能领几个月的生活费。不看的话，这500万亿跟你关系真不大。",
+      "impactWorld": "韩国年金体量膨胀，是全球“老龄化国家把储蓄转成长期资本”的一个样本。这笔钱往哪投，会影响亚洲资本市场结构，也让各国更快面对同一个难题：养老金攒得起来，却未必撑得住老年生活。",
       "sources": [
         {
           "name": "Yonhap News",
-          "url": "https://en.yna.co.kr/view/AEN20261214003500320"
+          "url": "https://en.yna.co.kr/view/AEN20261215003800320"
         }
       ]
     },
@@ -194,24 +191,23 @@
       "region": "kr",
       "regionLabel": "🇰🇷 韩国",
       "scope": "intl",
-      "category": "文化跨界",
+      "category": "硬核科技",
       "type": "fun",
-      "readMins": 0.8,
-      "date": "2026-12-14",
-      "title": "下班不喝一杯，改去踢一脚：韩国上班族的跆拳道“返厂维修”",
-      "lead": "大邱一家跆拳道馆的短视频火了：傍晚一辆黄色小巴停下，一群穿白色道服的上班族下车，齐刷刷九十度鞠躬喊“立正”——播放量已经破了570万。",
-      "enSummary": "A viral video from a Daegu taekwondo studio shows office workers in white dobok bowing and training after work, drawing over 5.7 million views as Korean adults return to the sport for nostalgia.",
+      "readMins": 0.7,
+      "date": "2026-12-15",
+      "title": "韩国空军签收一架“巴西造”大飞机，C-390来报到了",
+      "lead": "韩国空军最近收了个超大件快递——从巴西飞来的C-390运输机，还是头一架。",
+      "enSummary": "South Korea's Air Force received its first C-390 transport aircraft from Brazil on Tuesday. The delivery marks a diversification away from purely U.S.-sourced military hardware.",
       "body": [
-        "画面很简单：天刚擦黑，黄色小巴一停，西装换道服的成年人排队下车，教练一声口令，全员弯腰九十度。评论区一片“这不就是我小时候”。",
-        "对很多韩国人来说，跆拳道馆是童年的第二个家——考级、拉筋、被教练吼。长大以后工作压力大，回头踢两脚，反而比喝两杯更解压。",
-        "于是“成人跆拳道”成了新生意：不考段位、不比实战，主打一个出汗和怀旧。"
+        "空军15日表示，已经接收了从巴西订购的第一架C-390运输机。这架飞机由巴西航空工业公司生产，算是韩国军购清单上少见的“南美口味”。",
+        "韩国空军现役大头一直是美国货，突然从地球另一端买运输机，这本身就是一个信号：买装备这事，多找几家店看看货，心里更有底。"
       ],
-      "impactOrdinary": "健身房里撸铁太枯燥的人，多了一个便宜又社交的选择；道馆老板则发现，比起抢小学生市场，晚上八点后的上班族才是新蓝海。",
-      "impactWorld": "跆拳道是韩国最成功的文化输出之一，如今它从“青少年必修课”变成“成年人解压消费”，说明文化产品的生命周期可以被本土情绪重新续命——这比任何国家形象广告都更有说服力。",
+      "impactOrdinary": "普通人短期感受不到，但这笔单子背后连着维修、培训、零部件供应等一串本地就业。更大的看点是：韩国自己的国产大飞机梦，能不能借这股东风往前挪一步。",
+      "impactWorld": "韩国长期依赖美制装备，如今把巴西拉进供应链，说明中等强国在军购上越来越讲究“分散风险”。巴西航空工业也借机在全球军机市场刷了一波存在感，军火这门生意的格局在悄悄变得更多元。",
       "sources": [
         {
-          "name": "Korea Times",
-          "url": "https://www.koreatimes.co.kr/lifestyle/trends/20261214/nostalgia-brings-korean-adults-back-to-taekwondo?utm_source=rss"
+          "name": "Yonhap News",
+          "url": "https://en.yna.co.kr/view/AEN20261215004900315"
         }
       ]
     },
@@ -220,28 +216,24 @@
       "region": "eu",
       "regionLabel": "🇪🇺 欧洲",
       "scope": "intl",
-      "category": "社会百态",
+      "category": "宏观钱包",
       "type": "deep",
       "readMins": 2.5,
-      "date": "2026-12-14",
-      "title": "塞尔维亚凌晨一声巨响：14人没能醒来，上千人还在外面漂着",
-      "lead": "谁能想到，睡个觉的工夫，家门口就成了废墟——贝尔格莱德郊外巴里奇的那场爆炸，三天过去了，很多人的床还没能回去睡。",
-      "enSummary": "An overnight blast in Barič near Belgrade has killed 14 people and injured more than 1,700, with residents still barred from returning home three days on. Investigators have yet to establish a cause, and officials are urging the public not to speculate.",
+      "date": "2026-12-15",
+      "title": "欧元纸币要换新脸：鸟儿和河流上钞票，2030年代初就能花",
+      "lead": "钱包里那几张欧元，二十多年没换过模样，这回终于要整容了。",
+      "enSummary": "The European Central Bank has unveiled the first major redesign of euro banknotes, with birds and rivers chosen as the new motifs. The new notes could enter circulation in the early 2030s.",
       "body": [
-        "事情发生在凌晨，很多人是被震碎的玻璃和尖叫吵醒的。有人回忆说，先是一声闷响，接着整栋房子像被人从底下踹了一脚，孩子的哭声、邻居的喊声、碎砖落地声全混在一起。官方最新通报的死亡人数已经升到14人，受伤的超过1700人，全国进入为期三天的哀悼。",
-        "比伤亡数字更让人揪心的是「回不去」：事发区域至今封锁，居民不能返家，很多人这几晚是在亲戚家、体育馆或者车里凑合过的。至于爆炸原因，官方口径很谨慎，明确劝大家别乱猜——这在一场这么大的事故里，其实是句实在话，因为乱传的谣言比烟还呛人。",
-        "接下来的看点有两个。一是调查能不能给出经得起追问的结论，二是有没有一套像样的安置和赔偿方案。灾难新闻的寿命通常只有几天，但对住在巴里奇的人来说，账单、伤口和失去的亲人，是往后好几年的事。"
+        "欧洲央行正式公布了欧元纸币的第一次大改版方案，主题定为“鸟儿与河流”。这两个意象挑得挺讲究：鸟会飞、河会流，天然带点跨越国界的意思，也避免了把哪个国家的名人、建筑搬上钞票引发口水战——毕竟欧元是二十多个国家共用的钱，谁都不想被冷落。",
+        "按目前的节奏，新钞还得走一段设计定稿、防伪测试、印钞厂调试和ATM机升级的流程，真正到你手里大概要到2030年代初。也就是说，现在这套印着桥梁和拱门的老款，还能陪你花上好几年，钱包不用急着换。",
+        "对普通人来说，最直接的感受是“认钱”要重新学一遍：颜色、手感、防伪标识都会变。好在欧元体系一贯喜欢把面额做得一眼能分，不至于让你在超市收银台前举着钞票发愣。至于收藏爱好者，这大概又是一个开始攒“末代老钞”的理由。"
       ],
-      "impactOrdinary": "这事离我们看似很远，但提醒很实在：家里有没有易燃易爆的隐患？应急包、手电、常用药放在哪？真出事时，能不能第一时间找到家人、拿到证件，往往就差这几分钟的提前准备。",
-      "impactWorld": "一场原因未明的重大爆炸，考验的是国家应急能力的成色——救援快不快、信息透不透明、安置到不到位。这类事故也常成为欧洲各国重新审视工业与仓储安全监管的契机，巴尔干地区的投资信心同样会跟着晃一晃。",
+      "impactOrdinary": "短期啥也不用做，手上的欧元照花；过几年去欧洲旅游或换汇时，可能会同时遇到新旧两版钞票，商家都得认。喜欢收藏的人，可以留意保存几张旧版面额。",
+      "impactWorld": "货币是国家形象最日常的广告牌。欧元把动物和自然搬上钞票，等于把“绿色欧洲”的叙事印进了每个人的口袋，也是在美元主导的货币格局里，用软实力悄悄加固自己的存在感。",
       "sources": [
         {
           "name": "BBC Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC Europe",
-          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -250,23 +242,28 @@
       "region": "eu",
       "regionLabel": "🇪🇺 欧洲",
       "scope": "intl",
-      "category": "宏观钱包",
+      "category": "地缘安全",
       "type": "news",
       "readMins": 1.5,
-      "date": "2026-12-14",
-      "title": "比利时首相谈预算谈崩了，直接把辞职信一放走人",
-      "lead": "预算这东西，公司里开会吵，国家层面也一样吵——比利时首相德韦弗吵了几个月，最后选择把椅子一推：不干了。",
-      "enSummary": "Belgian Prime Minister Bart De Wever resigned after months of failed negotiations over the national budget, plunging the country into fresh political uncertainty.",
+      "date": "2026-12-15",
+      "title": "俄罗斯确认圣诞和新年停火，乌克兰能歇六天",
+      "lead": "打了这么久，终于有个能让人喘口气的窗口——虽然只有六天。",
+      "enSummary": "Russia's defence ministry has confirmed holiday ceasefires for Christmas and New Year. If observed, Ukraine would get a total of six days of respite.",
       "body": [
-        "比利时首相巴特·德韦弗宣布辞职，导火索是预算谈判迟迟谈不拢。简单说就是：钱不够花，谁掏、掏多少、从哪儿省，各党派各有各的算盘，谈来谈去把政府谈散了。",
-        "这种剧情在欧洲并不稀罕，但发生在比利时尤其微妙——这个国家本来就以组阁拖拉出名，政坛重新洗牌意味着很多政策要按下暂停键，尤其那些需要写进预算才能落地的民生项目。"
+        "俄罗斯国防部确认了圣诞与新年期间的停火安排。此前特朗普称他与普京通了电话，俄方同意搞一个“节日停火”，基辅方面也释放了支持的信号。算下来，如果两次停火都真的落实，乌克兰能迎来总共六天的安静日子。",
+        "六天是什么概念？对前线士兵是难得的合眼觉，对后方居民是能放心去修窗户、排队领水、给老人送药的几天。但停火这东西，纸面上写得再漂亮，也得看双方阵地上的士兵和无人机听不听话。",
+        "欧洲领导人普遍态度谨慎：欢迎，但盯着。因为节日停火常常是谈判的姿态，而不是战争的句号。所以这六天更像是一次测试——测的是各方到底想不想往谈判桌挪一步。"
       ],
-      "impactOrdinary": "政客辞职看着热闹，落到普通人身上是实打实的：福利调整、能源补贴、公共交通投入这些要花钱的事，很可能继续往后拖；做外贸和小生意的人，也得留个心眼，对方国家的政策节奏会变得难预测。",
-      "impactWorld": "比利时是欧盟总部所在地，政府一乱，欧盟层面的一些议题推进也会跟着打折。更重要的是，它再次暴露欧洲多国「财政紧张加联合政府碎片化」的结构性困境——钱包瘪了，共识就更难凑。",
+      "impactOrdinary": "欧洲民众最关心的是能源和物价会不会因此松一口气；乌克兰普通人则可能利用这几天抢修供暖、恢复供电，把最急的生活事办掉。",
+      "impactWorld": "节日停火如果被遵守，会成为后续谈判的信任试纸；如果被打破，各方在舆论场上就多了一个互相指责的把柄，军援和制裁的节奏也会跟着变。",
       "sources": [
         {
           "name": "BBC Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/14/russian-defence-ministry-confirms-holiday-ceasefires"
         }
       ]
     },
@@ -275,23 +272,24 @@
       "region": "eu",
       "regionLabel": "🇪🇺 欧洲",
       "scope": "intl",
-      "category": "生态奇趣",
-      "type": "fun",
-      "readMins": 0.8,
-      "date": "2026-12-14",
-      "title": "德国小孩树林里挖到一罐金子，值2.8万欧，最后归他们了",
-      "lead": "别人遛娃捡树枝，这家孩子遛出了金条——德国树林里一个玻璃罐，装着快三万欧的首饰。",
-      "enSummary": "Children who found gold jewellery worth €28,000 hidden in a jar in a German wood in May will be allowed to keep it, after no owner came forward.",
+      "category": "地缘安全",
+      "type": "news",
+      "readMins": 1.5,
+      "date": "2026-12-15",
+      "title": "英国军方一把手说实话：有些家底快要见底了",
+      "lead": "老装备退役了，新装备还没到货，中间这段空档，英国军方自己都捏把汗。",
+      "enSummary": "Air Chief Marshal Sir Richard Knighton warned that some UK defence capabilities will soon hit their lowest point, with gaps emerging as old equipment retires before replacements are ready.",
       "body": [
-        "今年五月，几个孩子在德国一片树林里发现一个玻璃罐，外面裹着两层塑料袋，打开一看金光闪闪，首饰总价值约2.8万欧元。孩子们的做法很实在：上交。",
-        "之后按程序走，该找失主找失主，该公示公示，结果迟迟没人来认领。于是这批金子最终判给了发现它的孩子们——童话里挖到宝箱的情节，这回真落在了现实里。"
+        "英国皇家空军参谋长理查德·奈顿爵士公开提醒：因为老装备陆续退役、替代品还没准备好上场，英军部分能力很快会掉到“历史最低点”，中间会出现明显的空档期。",
+        "这话从军方最高层嘴里说出来，分量不轻。国防采购最怕的就是“青黄不接”——旧的拆了，新的还在图纸上和测试场里打转，钱花了，战斗力却有一段时间是打折的。",
+        "放到当下的大环境里看，这类坦白其实也是在向政府和议会递话：预算要稳、订单别拖、时间表别老跳票。毕竟欧洲这两年的安全气氛，容不得太多空档。"
       ],
-      "impactOrdinary": "这新闻有趣的地方不在金子，而在规则：捡到东西怎么处理、归谁，全靠一套清楚的程序。小孩子照着规矩走，反而拿到了最圆满的结果——这比金子更值得讲给孩子听。",
-      "impactWorld": "它像一则关于信任的小寓言：一个社会对拾得物有稳定、可预期的处理办法，人们才愿意把东西交出来。制度越透明，善意的成本就越低。",
+      "impactOrdinary": "对英国老百姓来说，短期看不到直接变化，但国防开支和税收、就业、地方军工产业是连着的。军工订单延期，最后也会反映在地方经济上。",
+      "impactWorld": "欧洲多国都面临“旧装备退役、新装备未到”的同一个坎。这类空窗期会削弱北约在欧洲的常规威慑力，也让盟友更依赖美国，进而影响整个欧洲的防务自主节奏。",
       "sources": [
         {
           "name": "BBC Europe",
-          "url": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -300,23 +298,24 @@
       "region": "eu",
       "regionLabel": "🇪🇺 欧洲",
       "scope": "intl",
-      "category": "文化跨界",
+      "category": "硬核科技",
       "type": "fun",
-      "readMins": 0.6,
-      "date": "2026-12-14",
-      "title": "布达佩斯6℃的天，一百个「圣诞老人」只戴帽子就上街跑",
-      "lead": "羽绒服都嫌薄的天气，布达佩斯街头出现一群只戴圣诞帽的跑者——别急，这是第23届的慈善节目。",
-      "enSummary": "Around 100 runners in Santa hats and swimwear braved 6°C in Budapest for the 23rd Santa Speedo Run, an unconventional Christmas charity event.",
+      "readMins": 0.75,
+      "date": "2026-12-15",
+      "title": "G20前先谈生意：哈萨克斯坦盯上美国的太空和AI",
+      "lead": "峰会还没开，哈萨克斯坦已经先跑去和美国公司聊合作了，聊的还是太空和人工智能。",
+      "enSummary": "Kazakhstan's president Tokayev met US companies ahead of the G20 to discuss cooperation in space, AI and manufacturing, as the country seeks to upgrade its tech sector.",
       "body": [
-        "周日的布达佩斯，气温只有6摄氏度。约一百名跑者戴着圣诞帽、穿着泳装冲上街头，参加第23届「圣诞泳装跑」。围观的人裹着大衣，跑的人靠热情取暖。",
-        "别看画面搞笑，这是一场慈善活动：图的是热闹，收的是善款。二十多年办下来，它已经成了当地圣诞季固定的一景。"
+        "G20开幕前，哈萨克斯坦总统托卡耶夫先抽空和美国企业坐下来聊了聊，话题挺硬核：人工智能、太空探索，还有本土制造业。",
+        "这个中亚国家的算盘不难懂——不想只卖石油和矿产，而是想把产业链往高处挪，赚附加值更高的钱。找美国公司谈，图的就是技术和订单。",
+        "当然，大国之间夹缝里做生意，向来是技术要、姿态也要。谈得成是升级，谈不成至少也在峰会上刷了个存在感。"
       ],
-      "impactOrdinary": "所谓过节，不一定非得在家吃吃喝喝。凑个热闹、顺手做点好事，年味反而更足——当然，普通人还是把外套穿上，别硬学。",
-      "impactWorld": "这类「有点傻气但很温暖」的活动，是欧洲民间社会活力的小样本：不用等政策，一群普通人自己就能把善意组织起来，还顺便让城市有了记忆点。",
+      "impactOrdinary": "对我们普通人来说，这类合作最终可能体现在更便宜的算力服务、更好的卫星通信和导航上；中亚地区的年轻人也可能多出一批科技岗位。",
+      "impactWorld": "中亚正在成为大国科技与资源博弈的新棋盘。哈萨克斯坦用“多边下注”换取技术升级，这一模式很可能会被更多中间国家模仿。",
       "sources": [
         {
           "name": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/13/hungary-half-naked-santas-brave-the-cold-for-charity-in-budapest"
+          "url": "https://www.euronews.com/2026/12/14/tokayev-discusses-space-ai-and-industrial-cooperation-with-us-companies-ahead-of-g20"
         }
       ]
     },
@@ -327,22 +326,22 @@
       "scope": "intl",
       "category": "硬核科技",
       "type": "news",
-      "readMins": 1.3,
-      "date": "2026-12-14",
-      "title": "澳洲被黑客“围攻”，总理喊话：AI再猛也得有人踩刹车",
-      "lead": "这两天澳洲人的个人信息跟漏水的龙头似的往外淌，总理阿尔巴尼斯赶紧出来喊：AI可以帮忙，但最后拍板的还得是人。",
-      "enSummary": "Australia’s prime minister is calling for human oversight as AI-powered cyberattacks expose data of millions, with the opposition saying the country is under cyber siege.",
+      "readMins": 1.5,
+      "date": "2026-12-15",
+      "title": "动动嘴就能操作电脑？OpenAI的新玩意儿叫“跳伞”",
+      "lead": "以后可能不用再跟鼠标较劲了——张嘴说话，电脑自己干活。",
+      "enSummary": "OpenAI has unveiled Skydive, a voice-driven interface that lets users control a computer by speaking. The company says it runs more than ten times faster than its existing computer-use tools.",
       "body": [
-        "澳大利亚最近这波网络攻击，用“海啸”来形容不算夸张：几百万人的个人数据被翻了个底朝天，反对党直接说国家正处在“网络围攻”之下。总理阿尔巴尼斯出来喊话，意思很直白：AI可以用来防守，但关键决定不能全交给机器，得有人盯着。",
-        "说白了，黑客用AI找漏洞、写钓鱼邮件，速度比人快得多；防守方要是也全靠AI自动反击，万一它“手滑”封错系统、误伤普通人，麻烦更大。所以澳洲现在讨论的是给AI套上缰绳：该报警报警，该人工复核就人工复核。",
-        "这事不只是澳洲的烦恼。AI把网络攻防的门槛拉低，小团伙也能搞大动作，各国都在琢磨同一道题：技术跑得太快，监管和人的判断怎么跟上。"
+        "ChatGPT背后的OpenAI最近放出一个新产品，名字挺有意思，叫“Skydive”（跳伞）。说白了，就是让你直接对着电脑说话下指令，它替你把活儿干了——点开文件、翻网页、填表格，不用一只手在键盘和鼠标之间来回飞。",
+        "官方说这东西比它家现有的电脑操作功能快了十倍以上。十倍是什么概念？大概就是你以前泡杯咖啡等它反应，现在咖啡还没拆封，它已经办完了。",
+        "不过话说回来，“能替你操作电脑”和“敢让它替你操作电脑”是两回事。权限给到哪一步、出错了谁负责，恐怕是接下来更值得盯的问题。"
       ],
-      "impactOrdinary": "普通人最直接的感觉是：密码、验证码、银行短信得更当心，别随便点链接；企业则可能被要求多一道人工审核，办事慢半拍但更稳。",
-      "impactWorld": "AI网络战正在变成新的军备竞赛，谁能在效率和可控之间找到平衡，谁就能在数字时代少挨打；这也逼着各国把AI监管从口号变成硬规则。",
+      "impactOrdinary": "对天天跟电脑打交道的上班族来说，繁琐的重复操作可能真能外包出去；但对靠这些基础技能吃饭的岗位，也意味着门槛在被重新划定。",
+      "impactWorld": "AI正从“回答问题”迈向“直接动手”，谁掌握了替人操作系统的入口，谁就掌握了下一个流量闸门，全球科技竞争的重心也会从模型参数转向实际操作权限。",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss"
+          "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
         }
       ]
     },
@@ -351,24 +350,23 @@
       "region": "other",
       "regionLabel": "🌍 其他地区",
       "scope": "intl",
-      "category": "文化跨界",
+      "category": "宏观钱包",
       "type": "fun",
       "readMins": 0.8,
-      "date": "2026-12-14",
-      "title": "意大利小孩哥捧回U17世界杯，蓝衣军团终于有盼头了",
-      "lead": "意大利成年队最近老让球迷叹气，结果一群十七岁以下的小孩哥3比1干掉西班牙，先把世界冠军抱回家了。",
-      "enSummary": "Italy won the FIFA Under-17 World Cup for the first time, beating Spain 3-1 in the final and giving Italian football a much-needed lift.",
+      "date": "2026-12-15",
+      "title": "欧元纸币要“换脸”：鸟和河上了钞票，钱包终于有风景看",
+      "lead": "欧元用了二十多年，第一次大改版，主角居然是鸟和河流。",
+      "enSummary": "The European Central Bank has revealed the first major redesign of euro banknotes, featuring birds and rivers. The new notes could enter circulation in the early 2030s.",
       "body": [
-        "意大利足球最近老被球迷吐槽“锋无力”，没想到U17的小将们先争了口气：决赛3比1拿下西班牙，队史第一次捧起U17世界杯。",
-        "这群十七岁以下的孩子踢得一点不怯场，进攻敢压上，防守也够硬。对意大利来说，这不只是多一座奖杯，更像是青训体系递上来的一张“未来名片”。",
-        "当然，青年队夺冠不代表成年队马上翻身，但至少让蓝衣军团的球迷有了点盼头：原来家里还有一拨能打的“小孩哥”。"
+        "用了二十多年的欧元纸币，终于要整容了。这次露脸的不是什么历史名人，而是鸟和河流——设计上走的是“欧洲的自然与开放”路线。",
+        "新钞真正流到大家手上，还得等到2030年代初。也就是说，你现在钱包里那些旧票子，还能理直气壮地再躺几年。"
       ],
-      "impactOrdinary": "对普通球迷来说，周末看球又多了一个乐子：原来意大利不光会防守，小孩哥也能踢得这么热闹；家里有踢球孩子的，可能又要被教练多夸两句青训。",
-      "impactWorld": "青训成果正在重新分配足球强国的话语权，谁家梯队厚，谁就能在下一个周期少花冤枉钱；意大利这次夺冠，也给欧洲足球的青训竞赛添了一把火。",
+      "impactOrdinary": "对普通人来说最实际的不外乎两件事：新钞长什么样、认不认得出来，以及旧钞要不要赶着花掉。答案是不用慌，慢慢换就行。",
+      "impactWorld": "钞票是国家脸面，也是文化宣言。欧元把自然元素印上纸面，背后是欧洲在身份认同上的一次表态——不谈国别英雄，改谈共同的家园。",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -377,24 +375,24 @@
       "region": "other",
       "regionLabel": "🌍 其他地区",
       "scope": "intl",
-      "category": "生态奇趣",
+      "category": "地缘安全",
       "type": "news",
-      "readMins": 1.1,
-      "date": "2026-12-14",
-      "title": "肯尼亚大象“回家路”被农田截断，人象抢地谁让路？",
-      "lead": "肯尼亚安博塞利那边，大象迁徙的老路被新农场和村子一点点挤窄，最近几头大象死亡，把野生动物栖息地缩水的问题又摆上台面。",
-      "enSummary": "Elephant deaths in Kenya’s Amboseli ecosystem are raising alarms as expanding farms and settlements cut into migration routes and shrink wildlife habitats.",
+      "readMins": 1.2,
+      "date": "2026-12-15",
+      "title": "别人喊“弃核”，朝鲜说“接着搞”：新目标又定了",
+      "lead": "一边劝人放下，一边自己加码，半岛这盘棋又按了暂停键。",
+      "enSummary": "North Korea has set new goals for its nuclear programme, state media reported, defying international calls to denuclearise. The move comes amid ongoing US-South Korea talks.",
       "body": [
-        "肯尼亚安博塞利一带最近接连有大象死亡，调查来调查去，绕不开一个老问题：农场和定居点越铺越开，大象祖祖辈辈的迁徙路线被切成了碎块。",
-        "大象找水、找草得走老路，可路上现在多了篱笆、庄稼和人家，人象碰面就容易出事。野生动物保护者担心，栖息地再这么缩下去，象群数量和安全都会亮红灯。",
-        "当地人也不是故意跟大象过不去，种地吃饭是刚需。难就难在，保护和发展得坐一张桌子谈，不能总让大象和农民互相“背锅”。"
+        "朝鲜官方媒体放出消息，说要在最高领导人视察之后修订核力量建设目标——翻译成大白话就是：别人喊“无核化”，它回了一句“继续加码”。",
+        "时间点也挺讲究，正好卡在美国和韩国谈事情的时候。这种时候亮一下牌，比开会时举手发言更显眼。",
+        "从现实看，谈判桌上“先弃核再谈”的老剧本，眼下没什么人愿意照着念了。各方更可能的动作，是把资源往监测、防御和威慑上挪。"
       ],
-      "impactOrdinary": "对当地农民来说，庄稼被踩、围栏被撞是实打实的损失；对游客来说，未来看大象的safari可能更贵也更难；对普通人，这也是个提醒：生态保护不是远方的浪漫，是有人要吃饭、有象要走路。",
-      "impactWorld": "人兽冲突正在成为全球生态治理的硬骨头，肯尼亚的难题也是很多发展中国家的缩影：如何在保住饭碗的同时，给野生动物留一条活路，考验的是政策和智慧。",
+      "impactOrdinary": "听着遥远，但东亚的航班路线、市场情绪、能源和粮价这类细枝末节，常常被这类消息牵一牵。做外贸、炒股、留学的人，情绪波动会先落地。",
+      "impactWorld": "核门槛反复被踩，意味着全球核秩序的约束力在变薄。当“弃核”变成一句口号，其他地区的核抉择心理门槛也会跟着降低，这才是更深的那道涟漪。",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss"
         }
       ]
     },
@@ -403,24 +401,28 @@
       "region": "cn",
       "regionLabel": "🇨🇳 国内",
       "scope": "domestic",
-      "category": "民生烟火",
+      "category": "宏观钱包",
       "type": "deep",
       "readMins": 2.5,
-      "date": "2026-12-14",
-      "title": "“一年药费不到一百块”，这本民生账比啥都实在",
-      "lead": "家里有高血压、糖尿病老人的，最近去开药可能都愣了一下：怎么忽然这么便宜？",
-      "enSummary": "Thanks to centralized bulk procurement, some Chinese patients with chronic diseases now spend under 100 yuan a year on medicines such as atorvastatin, down from roughly 1,100 yuan before. The savings are quietly reshaping household budgets and the wider pharmaceutical market.",
+      "date": "2026-12-15",
+      "title": "明年买小汽车、买首饰、放烟花，缴税的地方要变了",
+      "lead": "明年1月1日起，小汽车等五个品目的消费税征收环节要调整，这事跟咱的钱包到底啥关系？",
+      "enSummary": "Starting January 1, China will shift the collection point of consumption tax for five categories including passenger cars. The change reshapes how tax revenue is shared between central and local governments and could subtly affect retail prices.",
       "body": [
-        "2026年全国医疗保障工作会议晒出的成绩单里，藏着一个很接地气的数字：部分高血压、糖尿病、乙肝等慢病患者，用上集采药之后，一年药费不到一百元。拿高血脂常用的阿托伐他汀钙片举例，10毫克规格、一天一片，集采前一年要掏约1100元，集采后大约50元，报销完个人负担还要更轻。",
-        "别小看这一千块的差价。对城里上班族来说，这可能是一顿聚餐；可对长期吃药的老人、对农村家庭来说，这就是每个月都要从牙缝里省出来的固定开销。药价从“一盒上百”降到“一年不足百元”，省下的不只是钱，还有那种“药不能停、钱不敢花”的心理压力。",
-        "更值得琢磨的是背后的逻辑：国家把采购量集中起来当“超级大买家”，用规模换价格，用竞争挤水分，再通过医保报销把最后一道坎抹平。这条路走得通，意味着一批又一批常用药、救命药还会接着降价。当然，便宜之外还得盯紧质量和供应，别让“降价药”在药房里悄悄消失，这才是真正的功夫。"
+        "先说结论：不是加税，也不是减税，主要是“在哪儿交、谁收着”这件事挪了个位置。过去这类消费税大多在生产环节就收走了，厂家出厂时一并缴；现在部分品目往零售、批发这头靠，链条更靠后。",
+        "那为啥要动？一句话，地方也需要更稳定的税源。消费在哪儿发生，税就在哪儿落地，这对拉动本地消费、改善营商环境是实打实的激励。地方有了动力，才更愿意把商场、车市、夜市搞热闹。",
+        "至于价格会不会变，得看具体品目和市场博弈。车市竞争这么卷，厂家多半自己消化一部分；首饰、烟花这类，终端标价可能会跟着核算方式微调。老百姓最实在的应对办法就一条：大件消费前，多问一句“含税价怎么算”，别糊里糊涂签字。"
       ],
-      "impactOrdinary": "家里有慢病老人的，全年药费可能从一千多降到几十块，省下来的钱可以给孩子添件冬衣、给爸妈加个检查；同时提醒一句，别因为便宜就自己乱停药换药，还是听医生的。",
-      "impactWorld": "中国用超大市场做“团购式”砍价，等于给全球药价谈判提供了一个可复制的样本。跨国药企必须重新算账：要么以价换量进中国市场，要么被本土仿制药挤出局，全球医药定价的重心正在悄悄东移。",
+      "impactOrdinary": "明年打算买车的，落地价可能因为征税环节变化出现几百到上千元的浮动；买金银首饰、过年买烟花，也留意小票上的税价拆分。多比价、多问一句，钱就不会白花。",
+      "impactWorld": "消费税征收环节后移，是中国财税体制改革的一块试金石。它意味着中国正从“生产地征税”转向“消费地征税”，这会让地方政府的招商引资逻辑从抢工厂转向抢人气、抢消费，长远看有利于形成以内需为压舱石的超大市场，也会让外资车企、奢侈品品牌重新评估在中国的定价与渠道策略。",
       "sources": [
         {
-          "name": "中新网时政",
-          "url": "https://www.chinanews.com.cn/ll/2026/12-14/10748206.shtml"
+          "name": "中新网财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748870.shtml"
+        },
+        {
+          "name": "中新网财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748765.shtml"
         }
       ]
     },
@@ -429,24 +431,24 @@
       "region": "cn",
       "regionLabel": "🇨🇳 国内",
       "scope": "domestic",
-      "category": "宏观钱包",
+      "category": "硬核科技",
       "type": "news",
-      "readMins": 1.5,
-      "date": "2026-12-14",
-      "title": "中央经济工作会议把“内需”排第一，翻成人话是啥？",
-      "lead": "大家都在问明年日子过得怎么样，会议的答案就俩字：内需。",
-      "enSummary": "The Central Economic Work Conference put cultivating domestic demand at the top of its agenda for next year, framing it as both an immediate growth stabilizer and a long-term strategic bet. In plain terms, Beijing wants households to have more money and more reasons to spend it.",
+      "readMins": 1.3,
+      "date": "2026-12-15",
+      "title": "AI把芯片抢光了，电脑手机游戏机跟着涨价",
+      "lead": "本来想换台新电脑过年的，先摸摸钱包——全球消费电子正排着队涨价。",
+      "enSummary": "A global AI computing boom is diverting chip capacity toward AI servers, tightening supplies of conventional memory chips. The cost pressure is now rippling through to phones, PCs and even cars.",
       "body": [
-        "经济日报评论员文章说得很直白：“培育和激发内需潜力”被放在明年经济工作几个重大问题之首。这既是稳住增长的当务之急，也是赢得发展主动的长远之策。说白了，外面风大雨大，家里这口锅得先烧热。",
-        "内需听着像文件词，其实拆开就是两件事：老百姓敢不敢花，企业愿不愿意投。敢花的前提是钱包鼓、后顾之忧少——就业稳不稳、房贷压不压人、看病上学贵不贵，都是账本上的真问题。所以促消费从来不只是发券那么简单，得让收入预期先稳下来。",
-        "当然，激发内需不是关起门来自己玩，而是把十四亿人的市场做成一张底牌。外面订单忽冷忽热的时候，家里有稳定的购买力，企业才敢扩产、敢招人，整条链条才转得起来。"
+        "道理不复杂：芯片厂就那么多条产线，AI服务器芯片利润高、订单猛，产能自然先紧着它。结果传统存储芯片的供给被挤窄了，价格顺着产业链一层层往上顶。",
+        "最后谁来买单？终端消费者、手机电脑厂商，连车企也跟着承压——现在一辆智能汽车里塞的芯片，比十年前的电脑还多。业内普遍判断，这波涨价短期难回头。",
+        "所以真需要换设备的，别死等“再降一点”，刚需就趁促销季下手；不着急的，清清内存、换块电池，老伙计再战一年也挺香。"
       ],
-      "impactOrdinary": "接下来一年，你可能会看到更多以旧换新、消费补贴、育儿养老方面的政策红包；做小生意的、跑服务的，客流有望回暖，但就业和收入的改善是慢功夫，别指望一夜变天。",
-      "impactWorld": "当外需不确定性上升，中国把增长引擎往内需上挪，等于给全球供应链一个稳定器；同时中国消费市场的“容量”也成了外交谈判桌上的筹码，谁想做生意，都得掂量这十四亿人的分量。",
+      "impactOrdinary": "想换手机、装新电脑、给孩子买游戏机的，预算可能要往上抬一档。二手市场和以旧换新会变得更划算，手头旧设备别急着扔。",
+      "impactWorld": "芯片产能的重新分配，本质上是全球算力竞赛的溢出效应。谁掌握存储与先进制程，谁就握着消费电子的定价权。这也倒逼中国厂商加速国产存储和成熟制程的替代，全球供应链的“双轨化”会走得更快。",
       "sources": [
         {
-          "name": "中新网时政",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748210.shtml"
+          "name": "中新网财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748759.shtml"
         }
       ]
     },
@@ -455,24 +457,24 @@
       "region": "cn",
       "regionLabel": "🇨🇳 国内",
       "scope": "domestic",
-      "category": "社会百态",
+      "category": "民生烟火",
       "type": "news",
-      "readMins": 1.0,
-      "date": "2026-12-14",
-      "title": "天没亮就地震，会宁先给救援车腾出一条“生命通道”",
-      "lead": "12月14日清晨5点13分，甘肃白银市会宁县突然晃了起来，很多人是被摇醒的。",
-      "enSummary": "A magnitude-5.8 earthquake struck Huining county in Gansu at 5:13 a.m. on Dec 14, with a depth of 10 km. Police imposed traffic controls on roads leading to the epicenter to keep rescue convoys and the injured moving through snow and ice.",
+      "readMins": 1.2,
+      "date": "2026-12-15",
+      "title": "在海南搞大棚养殖，贷款利息政府帮你扛，单户最高补200万",
+      "lead": "种大棚、养鱼养猪、建冷库的海南老乡注意了，贷款贴息申报窗口就开两天，手慢无。",
+      "enSummary": "Hainan has issued its fifth batch of interest subsidy guidelines for modern facility agriculture, with a cap of 2 million yuan per household. The application window runs for just two days in early January 2027.",
       "body": [
-        "据中国地震台网测定，这次地震5.8级，震源深度10公里，属于浅源地震，震感比较明显。冬天清晨，很多人还在被窝里，摇晃一来，第一反应是往外跑，外面却是零下的寒气。",
-        "会宁县公安局随后发布通告，对通往震中区域的道路实施交通管制。原因很实在：严冬时节路面有积雪结冰，团雾多发，一旦社会车辆涌进去堵成一片，救援力量、装备和伤员转运全得卡在路上。管制不是不让人回家，是给救命的车让道。",
-        "这种时候最能看出秩序的价值。当地提醒群众非必要不前往震区，遇到救援车队主动避让；家里有余力的，也可以关注官方发布的捐赠和志愿渠道，别自己盲目前往添堵。"
+        "范围挺实在：设施种植、设施畜牧、设施渔业，还有冷链物流和烘干，只要是从银行贷的款、用于这类建设，符合条件就能申请贴息，单户当年最高不超过200万元。",
+        "关键是时间紧。申报窗口定在2027年1月4日到1月5日，就两天，材料没备齐的现在就得动手，别等到窗口开了才翻抽屉找合同。",
+        "对搞农业的人来说，这相当于政府替你分担一块利息，资金周转能松口气，敢上设备、敢扩规模。"
       ],
-      "impactOrdinary": "如果你在甘肃、宁夏一带，这两天留意余震和道路结冰预警，出行别抢救援通道；家里备好手电、饮用水和常用药，把应急包放在伸手就能拿到的地方。",
-      "impactWorld": "中国西部地处地震活跃带，这次快速交通管制和应急响应，是基层应急体系的一次实战检验，也为“一带一路”沿线多震国家提供了可参考的救灾动员样本。",
+      "impactOrdinary": "海南本地搞种养、建冷库的农户和合作社，能实实在在少付一笔利息，省下的钱可以再添台设备。提醒一句：先跟当地农业农村部门问清材料清单，别错过那两天。",
+      "impactWorld": "设施农业是应对极端天气和市场波动的“稳定器”。中国用财政贴息撬动社会资本下乡，等于给粮食与农产品供给加了一层保险，也向世界展示了一种用金融工具稳产保供的路子。",
       "sources": [
         {
           "name": "中新网时政",
-          "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748209.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748872.shtml"
         }
       ]
     },
@@ -484,21 +486,21 @@
       "category": "文化跨界",
       "type": "fun",
       "readMins": 0.8,
-      "date": "2026-12-14",
-      "title": "“读书不如当主播”？这话先别急着信",
-      "lead": "刷到几个网红月入十万，就有孩子说不想念书了——这账算得太糙。",
-      "enSummary": "A wave of commentary pushes back against the notion that streaming fame beats schooling, warning that viral success is a survivorship illusion. The message to minors: finish your studies first.",
+      "date": "2026-12-15",
+      "title": "老外不逛景点了，改在中国蹦极、跟机器人赛跑",
+      "lead": "外国博主现在来中国，打卡的不是长城合影，而是新能源车、机器人和高桥蹦极。",
+      "enSummary": "Foreign tourists are shifting from sightseeing to immersive experiences, riding Chinese EVs, bungee jumping off mega bridges and racing humanoid robots. Their videos are going viral overseas.",
       "body": [
-        "最近有评论文章专门敲了这个警钟：“读书不如当主播”这种说法，是拿金字塔尖上的极少数，去对比绝大多数人的普通人生。你刷到的是爆火的那几个，刷不到的是几十万开了播没人看的账号。",
-        "流量这玩意儿像彩票，中奖的故事满网都是，亏本的人默默退场。而读书学到的本事是复利，慢是慢了点，但它不会因为你哪天不上热门就归零。未成年人心智还没定型，最容易把偶然当规律。",
-        "当然，也不必把当主播说得一无是处，能表达、会创作是好事。关键是顺序：先把底子打牢，再谈怎么玩花样。"
+        "美国网红“甲亢哥”又来了：坐着国产新能源车在上海街头穿梭，跑到花江峡谷大桥蹦极，还在深圳跟人形机器人同场竞技。视频一发，海外平台直接炸了。",
+        "这股风不是个例。越来越多外国游客把行程排成“体验清单”：坐高铁、扫二维码买早点、逛无人超市、试驾电动车。看风景变成了过日子。",
+        "说白了，最好的国家形象片，就是让老外自己举着手机拍。"
       ],
-      "impactOrdinary": "家里有中小学生的，别只会一句“不许玩手机”，不妨陪孩子一起算算账：一个百万粉账号背后有多少沉默账号，读书这条路的风险收益比到底怎么算。",
-      "impactWorld": "全球都在经历注意力经济的造富神话与教育焦虑的拉扯，中国这场讨论其实是在回答一个世界性难题：当算法能一夜造星，社会还要不要相信长期主义。",
+      "impactOrdinary": "景区和商圈会多出不少背着相机的外国面孔，做民宿、开小吃店、跑网约车的都可能多接单。会两句英语、愿意指个路，说不定就成了别人视频里的中国印象。",
+      "impactWorld": "当外国人的镜头从“看中国”转向“用中国”，中国制造和中国生活方式就成了最有力的软实力出口。这种民间自发的传播，比任何官方宣传片都更难被屏蔽，也更容易影响海外年轻人的中国观。",
       "sources": [
         {
-          "name": "中新网时政",
-          "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748211.shtml"
+          "name": "中新网财经",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748864.shtml"
         }
       ]
     },
@@ -507,24 +509,24 @@
       "region": "cn",
       "regionLabel": "🇨🇳 国内",
       "scope": "domestic",
-      "category": "贸易博弈",
+      "category": "社会百态",
       "type": "fun",
-      "readMins": 1.0,
-      "date": "2026-12-14",
-      "title": "央行闷声囤金，跟咱家压箱底的金镯子一个道理",
-      "lead": "金价上蹿下跳，中国买金的节奏却一点没乱——这份定力，像极了家里那位攒金饰的长辈。",
-      "enSummary": "China's gold reserves have climbed to a new level even as prices swing wildly, part of a broader push to diversify away from dollar assets. The steady buying signals patience rather than speculation.",
+      "readMins": 0.9,
+      "date": "2026-12-15",
+      "title": "厂房顶上发电、屋里做伞，江西这个镇把打工变成了“家门口上班”",
+      "lead": "缝纫机哒哒响，屋顶光伏板闪闪亮，万载县的乡亲如今不用再背着包往外跑了。",
+      "enSummary": "In Wanzai County, Jiangxi, four villages jointly built an umbrella-making base with rooftop solar panels. The micro-factories let villagers earn a steady income without leaving home.",
       "body": [
-        "报道说得很形象：金价动荡未止，中国囤金的节奏却没停，黄金储备站上了新台阶。注意关键词是“节奏没停”，不是追涨杀跌，而是按月按步地慢慢加。",
-        "这跟咱们普通人攒金镯子逻辑相通：不是为了明天卖了赚差价，而是家里得有一块不认任何人脸色的硬通货。对一个大国来说，黄金储备就是压箱底的那份底气，尤其在美元资产被当成工具使用的当下。",
-        "当然，囤金不等于看空一切，更像买保险——平时不显山露水，真遇到风浪时，它就是那张能换来时间和主动权的牌。"
+        "车间里伞骨在手上飞快成型，厂房顶上一排排光伏板把电送进电网——一份地，挣两份钱。",
+        "四个村联建，把“微工厂”开到了村口。以前是过完年就往外走，现在送完孩子上学就能进车间，中午还能回家做顿饭。",
+        "这种小而散的产业，看着不起眼，却是稳住乡村人心的关键一手。"
       ],
-      "impactOrdinary": "央行慢慢买金，说明长期看黄金仍有“压舱石”作用，但普通人别把它当股票炒，追高买金饰往往先亏加工费；想配置就小额、长期、分批，别加杠杆。",
-      "impactWorld": "全球央行连年增持黄金，是美元信用被反复消耗后的集体动作。中国稳步加仓，既是资产安全的防守，也是推动国际货币体系多极化的一枚慢棋。",
+      "impactOrdinary": "对农村家庭来说，最大的变化不是多挣几百块，而是不用两地分居：老人有人照应，孩子不用当留守儿童，家庭开支和照护成本一起降下来。",
+      "impactWorld": "乡村微工厂加分布式光伏，是中国县域经济的一种低成本解法。它证明了产业不必都挤在沿海大城市，家门口的就业同样能撑起内需，这为其他发展中国家解决农村剩余劳动力问题提供了一个可复制的样本。",
       "sources": [
         {
-          "name": "中新网财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748158.shtml"
+          "name": "中新网时政",
+          "url": "https://www.chinanews.com.cn/txy/2026/12-15/10748865.shtml"
         }
       ]
     }
@@ -538,16 +540,17 @@
       "category": "双城科创",
       "type": "deep",
       "readMins": 1.0,
-      "date": "2026-12-14",
-      "title": "深圳给机器人产业下了张三年「军令状」：从展会跳舞，直接搬进车间干活",
-      "lead": "一句话：深圳专门给智能机器人出了个2026到2028年的三年工作方案，摆明了要把机器人从展台请进工厂、仓库和小区。",
-      "enSummary": "Shenzhen has rolled out a three-year action plan (2026-2028) to scale up its intelligent robotics industry, tying tech breakthroughs to real-world deployment. The city is betting its hardware supply chain can turn robot demos into mass-produced, revenue-generating machines.",
+      "date": "2026-12-15",
+      "title": "深圳给机器人产业排了张三年课表：2026到2028，重点是“能干活”",
+      "lead": "别被这份文件的长名字劝退，翻译成家常话就是：深圳要给机器人产业当三年班主任，从样品到量产这段最容易掉链子的路，政府准备搭把手。",
+      "enSummary": "Shenzhen has issued a three-year action plan (2026-2028) to push its intelligent robotics industry toward high-quality development. The focus is shifting from flashy demos to machines that can actually work, scale, and sell.",
       "body": [
-        "这份方案最值钱的地方，是它不像一张「鼓励大家努力」的倡议书，而更像一张施工图：技术攻关、整机量产、场景开放、零部件配套，四件事被捆在一起推进。深圳的底气在于硬件供应链——电机、减速器、传感器、结构件，很多都能在一小时车程内凑齐，样机改一版不用等半个月。说白了，别的地方还在为「能不能造出来」发愁，深圳琢磨的是「怎么造得快、造得便宜、造得能量产」。",
-        "对创业者来说，这既是红包也是考试。红包是场景和资源：工厂搬运、仓储分拣、园区巡检、医院配送这些真实场地有望陆续开放，意味着你不用再靠PPT证明自己有客户。考试是节奏：政策盯着「产业化」，光有会翻跟头的演示视频不够，得拿出能连续跑八小时不死机、坏了有人修、成本算得过来的产品。接下来两三年，机器人赛道大概率会从「比谁更酷」变成「比谁更能交货」。"
+        "这份通知由深圳市工信局和科创局联合印发，名字长得像绕口令，但含金量在于“联合”两个字——两个局一起署名，意味着技术攻关和产业落地要一条线打通，不是发个文件就算交差。三年期的方案最能说明态度：机器人不是今年追个风口明年就换赛道的事，从2026到2028，得按年度交出成绩单。对本地做机器人的公司来说，这种文件的价值不在字面补贴，而在预期——你能顺着它去找场景、找配套、找订单，投资人问起来也有个准头。",
+        "深圳真正的底牌是供应链。在南山写代码、在宝安打样、在东莞开模，一天能跑完三个城市，这种一小时圈的速度，全国没几个地方能比。机器人从实验室样机走到量产，中间那段最烧钱也最容易死，减速器、灵巧手、力控传感器、具身智能大模型，哪一环卡住都得原地打转。所以这类方案的看点，是把“卡脖子零件”和“真实场景”两头对上——工厂、仓库、巡检、物流先上，让机器人在干活中迭代，而不是在展厅里跳舞。",
+        "行业趋势也很清楚：机器人正在从“看起来厉害”转向“算下来划算”。谁能把单台成本打下来、把故障率压下去，谁就能拿到订单。深圳这波押注，赌的是制造业腹地加硬件供应链的组合拳。"
       ],
-      "impactOrdinary": "普通人最直观的感受是：小区里送快递的小车、商场里擦地的机器人、变电站里巡检的铁家伙会越来越多。找工作也可以多留意机器人调试、运维、部署工程师这类新行当——不用写顶尖算法，但要懂设备、能出差、会跟客户掰扯现场问题，这类人现在挺抢手。",
-      "impactWorld": "放到全国产业链看，深圳这步棋是把「零部件—整机—算法—场景」串成一条线。一旦整机量产跑通，珠三角很可能成为人形机器人和商用服务机器人的第一批量产基地，上游的减速器、伺服、灵巧手供应商也会跟着吃到订单，其他城市的机器人园区则要面对被虹吸的压力。",
+      "impactOrdinary": "对普通人的影响是渐进的：搬箱子、巡检、送物料这类重复活儿会先被机器接手，工厂招工结构会变；想转行的可以留意机器人调试、运维、数据标注这些新岗位，门槛没有想象中高。家里要买陪护或清洁机器人，接下来两三年选择会更多、价格更实在，但别指望一上来就全能。",
+      "impactWorld": "对产业链来说，深圳是硬件供应链的关键节点，方案一推，珠三角的减速器、伺服电机、传感器配套厂会跟着升级，和长三角的整机厂形成既竞争又配套的格局。放到全国看，这是中国机器人从“买零件组装”走向“自己定义产品”的一次加码；放到全球看，深圳的成本优势一旦和量产能力合上，出海就是顺理成章的事。",
       "sources": [
         {
           "name": "深圳政府在线",
@@ -564,20 +567,21 @@
       "category": "双城科创",
       "type": "news",
       "readMins": 1.0,
-      "date": "2026-12-14",
-      "title": "深圳每挣两块钱，就有一块来自新行当：「20+8」政策升到3.0版",
-      "lead": "一句话：深圳的新兴产业已经撑起GDP的四成三，配套的「20+8」产业集群政策也顺势升级到3.0版，从撒钱招商转向养生态。",
-      "enSummary": "Emerging industries now account for 43 percent of Shenzhen's GDP, prompting the city to upgrade its 20+8 industrial cluster policy to version 3.0. The shift moves from subsidies and land deals toward ecosystem support, testbeds and talent services.",
+      "date": "2026-12-15",
+      "title": "深圳“20+8”升到3.0版：新兴产业已经撑起四成多GDP",
+      "lead": "政策都出到第三版了，说明前两版不是纸上画画——新兴产业占了深圳GDP的43%，这回是趁热再加一把火。",
+      "enSummary": "Shenzhen has upgraded its signature 20+8 industrial policy to version 3.0, as emerging industries now account for 43 percent of the city's GDP. The emphasis is moving from handing out land and subsidies to building scenarios, capital, and ecosystems.",
       "body": [
-        "所谓「20+8」，就是20个重点产业集群加8大未来产业，从半导体、智能网联汽车到合成生物、空天技术都在名单上。这次升到3.0版，关键不是补贴数字变大，而是打法变了：早些年更像给钱给地请你来建厂，现在讲究给生态——中试平台、应用场景、人才住房、产业基金、检验检测，一样样补齐。对做硬科技的人来说，这比一次性奖励实用得多，因为从样品到量产中间那段最烧钱、最容易死的路，有人帮你垫了一截。",
-        "含金量还体现在「连续性」三个字。产业政策最怕朝令夕改，企业做三年研发规划，最想知道的是明年还有没有这碗饭。深圳把新兴产业做到GDP四成三再升级政策，等于告诉市场：这条道我们会长期走。当然，聪明的创业者别只盯着补贴表格选赛道，风口上挤满了人，最后拼的还是订单和毛利。政策给的是梯子，爬不爬得上去还得看自己的腿。"
+        "43%这个数字，比任何宣传口号都好使。它意味着深圳每挣100块钱，就有43块来自新兴产业，房地产和传统制造的分量在往后排。“20+8”说白了就是一张清单：20个产业集群加8个未来产业，政府照着清单配土地、配基金、配人才房、配算力。升级到3.0版，通常意味着打法变了——前两版主要是给地、给钱、把企业请进来；到了第三版，地基本给完了，接下来得帮企业找订单、找场景、找资本，让已经落地的公司真正长起来。",
+        "对创业者来说，这张清单值得当成选赛道的参考图。进了集群名单，意味着融资对接、产业空间、人才政策这些资源有正规通道；但也要清醒，政策资源往往向头部企业和“卡脖子”环节集中，小团队硬挤热门赛道容易被挤扁，不如在细分环节找个别人不愿干的活儿。趋势上看，深圳的路数是“制造业当家加未来产业押注”两条腿走路：一边守住电子信息、新能源这些老本行，一边在低空经济、具身智能、量子信息这些新篮子里提前下注。",
+        "当然，政策版本号越高，考核也越细。企业别只盯着文件里的好话，要看配套细则落在哪个部门、申报窗口什么时候开，那才是真金白银。"
       ],
-      "impactOrdinary": "对在深圳上班的科技人来说，这意味着岗位结构继续往硬科技倾斜：芯片验证、电池工艺、医疗器械注册、合成生物实验员这些职位会更多，薪资也更抗跌。对普通市民，产业升级带来的税收会体现在地铁、学校、医院这些公共投入上；当然，年轻人扎堆的片区房租压力也还是会跟着涨。",
-      "impactWorld": "从全国看，深圳这套「集群清单+生态配套」的打法，已经成了不少城市抄作业的模板。它真正的影响在于把制造业往价值链上游推：研发、设计、中试留在深圳，量产和配套外溢到东莞、惠州、深汕合作区，形成一个大湾区分工网络，也倒逼其他城市从拼土地价格转向拼产业服务。",
+      "impactOrdinary": "对普通人最直接的是就业风向：新兴产业集群扩起来，工程师、算法、工艺、销售岗位的薪资和流动性会更强，学理工科的留在深圳的理由又多了一条。间接影响是城市资源继续向产业园区倾斜，租房热度和通勤格局会跟着变；想转行的人，可以盯着清单里那几个未来产业提前学点基本功。",
+      "impactWorld": "放到全国看，深圳这套“集群清单加年度迭代”的打法，已经成了不少城市抄作业的模板，43%这个比例也会给其他城市带来压力。产业链上，深圳的整机和研发总部会把制造、配套外溢到东莞、惠州乃至粤东粤西，形成更大的区域分工；对外则是在全球新兴产业竞争里，多一个靠供应链效率说话的选手。",
       "sources": [
         {
           "name": "21财经",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnBaTWhDamZ1ajdRaWNtYUtfV3czNlhIZFdFSlZ6Q0hLOURaQ3AteVlScUFwdlBPZDQxdzZ1NkRsZy0tYm8tNmo5eHg5dzJiUlBkeHI2ajc0QmNyVFN6SkIxT0x1TDQ2UTFyaVFTdGp4TXB2bjRNeFhkQUQ5b0wySFBXNkZlVTZXdEc5TkJfYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcno1X3FMdkxBQ0NXWWwyVXV3RXVtYnYzQ3F6a2FUOEVFSXg3TnZ4bXdkVm9YTk84U2xHM1c3YjhtOHU3U1kxUU5zM2d1ZkRHTmV6MnVkcUNEMEQ3cS1KVjRDZGh0aGVaNHlRV1VZTmJTT005VkZOTmhMalpWeWphQ1pNOHhVay03UHJ4RnUycXBseXlv?oc=5"
         }
       ],
       "city": "shenzhen"
@@ -590,24 +594,24 @@
       "category": "双城科创",
       "type": "deep",
       "readMins": 1.0,
-      "date": "2026-12-14",
-      "title": "长沙这场“科技相亲会”，把政策、钞票和需求拉到一张桌上",
-      "lead": "说白了，第三届麓山科技金融大会就是给长沙的科技老板们搭了个“相亲局”：有钱的、有技术的、有政策的，坐下来当面把事儿谈成。",
-      "enSummary": "The third Lushan Sci-Tech Finance Conference in Changsha brought policymakers, investors and tech firms together for direct matchmaking. It signals the city's push to turn financial capital into real support for local tech startups.",
+      "date": "2026-12-15",
+      "title": "长沙这场科技金融大会，专治科技企业“兜里没钱、手里没抵押”",
+      "lead": "搞技术的老板最怕一件事：技术挺硬，账上挺空——长沙把银行、基金和科技企业按到一张桌上，专门聊这事。",
+      "enSummary": "The third Lushan Sci-Tech Finance Conference in Changsha brought policymakers, banks, funds and tech firms together to match capital with real demand. For local founders, it signals a more regular channel for funding beyond collateral-based loans.",
       "body": [
-        "科技公司最怕什么？不是技术做不出来，是技术做出来之后没钱往下走。这场大会的主题就四个字：精准对接——政策、产品、资本、需求四方坐到一块儿，银行、基金、政府部门和科技企业面对面聊，不用再一层层递材料、等回音。对长沙本地做硬科技、做软件的创业者来说，这种场合的含金量在于：它不是听领导讲话的会，而是能当场问清楚“我这个项目能对接哪只基金、哪条政策”的会。",
-        "更值得琢磨的是“麓山”这个牌子被反复拿出来做，说明长沙想在科技金融上搞出自己的招牌，而不只是零散撒钱。科技金融本质上是把“看不懂技术”的钱，变成“敢投技术”的钱——这中间需要政府陪跑、需要风险补偿机制、需要让资本敢在早期下注。长沙这几年在工程机械、新材料、信创上有底子，如果金融这口气能接上，本地科技公司从“活得下去”到“长得起来”的距离就会短不少。"
+        "长沙办的这个麓山科技金融大会，今年已经是第三届了。名字听着有点端着，其实干的事很接地气：让政府部门的政策、金融机构的产品、投资人的钱，和科技企业真实的需求坐在一块儿，别各说各话。科技公司最典型的尴尬是“有技术、没厂房、没抵押物”，跑去银行按老规矩一算，贷不出来；这回大会要推的，就是让懂技术的和懂钱的互相听懂对方在说什么。",
+        "一届一届办下来，说明它不是开个会拍张照就完事，而是想把对接做成常态。对长沙的科技创业者来说，意义在于融资渠道不止“找亲戚朋友凑”这一条：政策工具、信贷产品、股权资本、产业订单，都能在同一场合里碰一碰。真要说含金量，就看会后有多少企业拿到钱、多少产品落地——会开得热不热闹是表象，钱有没有流到实验室和车间里才是里子。"
       ],
-      "impactOrdinary": "对普通打工人来说，钱往科技企业流，最直接的就是岗位和薪资的机会变多；对本地科技从业者和创业者来说，这类对接会值得多跑几趟——很多融资和政策信息，就在这种场合的走廊聊天里。",
-      "impactWorld": "放到区域层面，长沙是在补科技金融这块短板。中部城市普遍不缺高校和工程师，缺的是敢投早期的资本生态；一旦这个环节打通，长沙对全省乃至中部科技企业的“吸金”能力会明显上升。",
+      "impactOrdinary": "对本地科技从业者，尤其是做硬科技、轻资产的小团队，这类对接会意味着多一条正经融资通道，不必一上来就抵押房子；对普通人，科技企业活得下去，本地的高薪技术岗位和上下游配套才稳得住。",
+      "impactWorld": "长沙把科技、产业、金融往一个循环里拧，是在给中部城市的科技成果转化补“资金毛细血管”。这条路走顺了，对全国同类城市解决科技型中小企业融资难，也有可复制的样本价值。",
       "sources": [
-        {
-          "name": "凤凰网",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lc3dlTm93R05hTUZOT2R3WEFSd1YzZEV4dFFDQldEMllHUGZxUTBQVHAzYmFIaU5rRFJOdGo2ZVhoclhEeXRjakxXQ1A?oc=5"
-        },
         {
           "name": "中国科技网",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JeHZWdFNZMS12RjR1UU03czZCZzM3RU9ITTBYZFlMTDc5MXR2T1hBYTZUa0lNY1V4OXJqb25CMi02S0NKOXc0TEdHMVZJWnlUc2lYR2FiUFhMUFM4TDRDdnlUQlh4LXR3VmxVdWVDams?oc=5"
+        },
+        {
+          "name": "凤凰网",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1lc3dlTm93R05hTUZOT2R3WEFSd1YzZEV4dFFDQldEMllHUGZxUTBQVHAzYmFIaU5rRFJOdGo2ZVhoclhEeXRjakxXQ1A?oc=5"
         }
       ],
       "city": "changsha"
@@ -620,16 +624,16 @@
       "category": "双城科创",
       "type": "news",
       "readMins": 1.0,
-      "date": "2026-12-14",
-      "title": "长沙给科技大项目立了“规矩”：重大专项怎么管，钱怎么花，写清楚了",
-      "lead": "长沙科技局和财政局联合发了个《长沙市科技重大专项管理办法》，说人话就是：政府拿钱砸大项目，砸给谁、怎么盯着花、出了成果怎么算，都摆到明面上。",
-      "enSummary": "Changsha's science and finance bureaus issued new rules for managing major sci-tech special projects. The rules clarify how public funds are allocated, supervised and evaluated, making the city's big-bet funding more transparent and predictable.",
+      "date": "2026-12-15",
+      "title": "长沙给科技重大专项立了新规矩：钱要花在刀刃上，也要花得明白",
+      "lead": "长沙科技重大专项有了新的管理办法，说白了就是一句话：政府的钱支持真攻关，但每一笔都得说得清、查得到。",
+      "enSummary": "Changsha has issued a new management rule for its major sci-tech special programs, tightening how public money is allocated, tracked and evaluated. For local researchers and firms, clearer rules mean a more predictable path to funding key technology breakthroughs.",
       "body": [
-        "别小看这份“管理办法”，它管的不是几百块的小课题，而是科技重大专项——就是那种一个项目能带动一条产业链的大钱。管理办法这种文件看着枯燥，干的却是关键活儿：把立项、资金拨付、过程监管、验收结题这一整套流程定下来，减少“谁会跑谁拿钱”的空间，也让企业知道该按什么节奏准备材料、按什么标准交成果。对想申报的团队来说，这相当于提前拿到了考试大纲。",
-        "往深了看，这透露的是长沙科技投入思路的转变：从“撒胡椒面”转向“集中力量办大事”。重大专项通常盯着本地有优势的赛道，比如工程机械、新材料、信创、北斗应用这些，钱堆在一个点上，才可能砸出技术突破和产业配套。当然，规矩立得越细，对企业的项目管理能力要求也越高——光有技术不够，还得会算账、会写节点、会证明自己干成了什么。"
+        "长沙市科技局和市财政局联合印发了《长沙市科技重大专项管理办法》，这份文件管的不是小打小闹的补贴，而是冲着关键技术攻关去的那笔钱。为什么要专门立规矩？因为重大专项金额不小、周期不短，最怕两件事：一是钱撒胡椒面，谁都分一点、谁都没干成；二是过程糊涂，立项时热闹，验收时说不清成果在哪儿。管理办法要解决的，就是把“支持谁、怎么给、怎么查、怎么评”这几个环节钉死。",
+        "对长沙的科研团队和科技企业来说，这类文件其实是个好消息。规矩越清楚，申报就越有章可循，不用猜“今年风向是啥”；同时它也意味着竞争更实在——想拿重大专项，得有真问题、真团队、真路线图。行业趋势也明摆着：地方科技投入正从“广撒网”转向“抓重点”，从看论文数量转向看能不能形成技术突破和产业带动，谁能把攻关目标和落地场景讲明白，谁就更占先。"
       ],
-      "impactOrdinary": "对普通市民来说，财政的钱花得透明，本身就是好事；对本地科技企业和高校团队来说，申报路径更清晰了，但也意味着“先拿钱后交差”的时代过去了，过程和成果都要经得起查。",
-      "impactWorld": "从全国产业链看，地方把重大专项管理规范化，是科技经费从“给项目”走向“给结果”的一步。长沙若能用这套机制在优势产业上持续砸出成果，会强化中部在先进制造和信创领域的配套地位。",
+      "impactOrdinary": "对本地科技从业者，申报路径更透明，少走弯路，但也别指望靠包装材料过关；对普通人，这意味着财政资金更可能落到能变成产品、变成岗位的真项目上，而不是散成一堆看不见的补贴。",
+      "impactWorld": "重大专项的管理规范化，是地方科技治理走向精细化的一个缩影。它影响的不只是一个城市的项目分配，也关系到区域产业链上关键环节能不能补上、科研经费使用能不能经得起检验。",
       "sources": [
         {
           "name": "湖南省人民政府",
@@ -642,42 +646,42 @@
   "polls": [
     {
       "id": "poll1",
-      "question": "iPhone都要20岁了，你手里那台几岁？",
+      "question": "无人重卡天天给宜家送货，你第一反应是？",
       "options": [
         {
           "id": "a",
-          "label": "刚成年，还热乎",
+          "label": "科技真香，货更快",
           "baseVotes": 42
         },
         {
           "id": "b",
-          "label": "奔三，缝缝补补又一年",
+          "label": "司机师傅咋办",
           "baseVotes": 36
         },
         {
           "id": "c",
-          "label": "比我家娃还大，成传家宝了",
+          "label": "先别上高速，我有点慌",
           "baseVotes": 22
         }
       ]
     },
     {
       "id": "poll2",
-      "question": "下班后的“返厂维修”，你选哪一派？",
+      "question": "韩国三户就有一户独居，你向往哪种“一个人过”？",
       "options": [
         {
           "id": "a",
-          "label": "喝一杯，话匣子打开",
+          "label": "清净自在，锅碗自己洗",
           "baseVotes": 51
         },
         {
           "id": "b",
-          "label": "踢一脚，汗出来再说",
+          "label": "有人搭伙，互不打扰",
           "baseVotes": 31
         },
         {
           "id": "c",
-          "label": "躺平，谁也别叫我",
+          "label": "还是热闹点，怕冷清",
           "baseVotes": 18
         }
       ]
