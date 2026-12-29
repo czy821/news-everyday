@@ -760,6 +760,17 @@ def main():
     cover_path, cover_theme = pick_daily_cover(headline, subtitle, all_articles, prev_cover, next_num)
     print(f"[OK] Selected daily cover: {cover_theme} ({cover_path})")
 
+    for _art in all_articles:
+        for _k in ("title", "lead", "enSummary", "impactOrdinary", "impactWorld"):
+            if isinstance(_art.get(_k), str):
+                _art[_k] = clean_punctuation(_art[_k])
+        if isinstance(_art.get("body"), list):
+            _art["body"] = [clean_punctuation(p) for p in _art["body"] if str(p or "").strip()]
+        elif isinstance(_art.get("body"), str):
+            _art["body"] = [clean_punctuation(p) for p in re.split(r"\n+", _art["body"]) if p.strip()]
+    headline = clean_punctuation(headline)
+    subtitle = clean_punctuation(subtitle)
+
     edition = {
         "editionNumber": next_num,
         "date": today_str,
