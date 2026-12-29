@@ -945,6 +945,22 @@
       return { title: '茶馆新客', min: 0, next: 80 };
     }
 
+    
+    function cleanPunctuation(str) {
+      return String(str || '')
+        .replace(/([。！？])[,，、；;]+/g, '$1')
+        .replace(/[,，、；;:：]+([。！？])/g, '$1')
+        .replace(/。{2,}/g, '。')
+        .replace(/，{2,}/g, '，')
+        .replace(/、{2,}/g, '、')
+        .replace(/；{2,}/g, '；')
+        .replace(/，、|、，/g, '，')
+        .replace(/,\s*,+/g, ',')
+        .replace(/\.\s*,|,\s*\./g, '.')
+        .replace(/^[，,、；;。]+/gm, '')
+        .trim();
+    }
+
     function escapeHtml(str) {
       return String(str || '')
         .replace(/&/g, '&amp;')
@@ -1110,7 +1126,7 @@
 
       if (q) {
         list = list.filter(a => {
-          const hay = [a.title, a.lead, a.enSummary, a.category, a.regionLabel, a.body].join(' ').toLowerCase();
+          const hay = [a.title, a.lead, a.enSummary, a.category, a.regionLabel, Array.isArray(a.body) ? a.body.join(' ') : a.body].join(' ').toLowerCase();
           return hay.includes(q);
         });
       }
@@ -1315,12 +1331,12 @@
 
             <!-- Headline -->
             <h3 class="font-serif font-bold text-base sm:text-[17px] leading-snug ${isRead ? 'line-through decoration-neutral-400/60' : ''}">
-              ${escapeHtml(a.title)}
+              ${escapeHtml(cleanPunctuation(a.title))}
             </h3>
 
             <!-- Chinese Lead -->
             <p class="text-xs leading-relaxed text-neutral-600 dark:text-neutral-300 line-clamp-3 ${blurZh ? 'immersion-blur' : ''}" ${blurZh ? 'title="悬停或点击查看中文"' : ''}>
-              ${escapeHtml(a.lead)}
+              ${escapeHtml(cleanPunctuation(a.lead))}
             </p>
 
             <!-- Bilingual EN Strip -->
@@ -1333,7 +1349,7 @@
                     <span>🔊</span><span>听读</span>
                   </button>
                 </div>
-                <p class="font-en text-[13px] leading-relaxed text-ink dark:text-inkDark line-clamp-3">${renderClickableEnglish(a.enSummary)}</p>
+                <p class="font-en text-[13px] leading-relaxed text-ink dark:text-inkDark line-clamp-3">${renderClickableEnglish(cleanPunctuation(a.enSummary))}</p>
               </div>
             ` : ''}
           </div>
@@ -1448,18 +1464,18 @@
       typeBadge.className = `px-2 py-0.5 rounded-full text-[11px] font-semibold ${ts.cls}`;
       document.getElementById('modal-read-mins').textContent = `约 ${a.readMins || 1.3} 分钟`;
       document.getElementById('modal-date').textContent = a.date || state.edition.date;
-      document.getElementById('modal-title').textContent = a.title;
-      document.getElementById('modal-lead').textContent = a.lead || '';
+      document.getElementById('modal-title').textContent = cleanPunctuation(a.title);
+      document.getElementById('modal-lead').textContent = cleanPunctuation(a.lead || '');
 
       const enBox = document.getElementById('modal-en-box');
       if (a.enSummary) {
         enBox.classList.remove('hidden');
-        document.getElementById('modal-en-summary').innerHTML = renderClickableEnglish(a.enSummary);
+        document.getElementById('modal-en-summary').innerHTML = renderClickableEnglish(cleanPunctuation(a.enSummary));
       } else {
         enBox.classList.add('hidden');
       }
 
-      const paras = String(a.body || '').split(/\n+/).filter(Boolean);
+      const paras = (Array.isArray(a.body) ? a.body : String(a.body || '').split(/\n+/)).map(p => cleanPunctuation(p)).filter(Boolean);
       document.getElementById('modal-body').innerHTML = paras.map(p => `<p>${escapeHtml(p)}</p>`).join('');
 
       updateModalBlindUI();
@@ -1516,7 +1532,7 @@
         tab.className = 'impact-tab flex-1 py-2.5 text-xs font-semibold transition-colors ' +
           (active ? 'bg-cardLight dark:bg-cardDark text-terracotta border-b-2 border-terracotta' : 'text-neutral-500 hover:text-ink dark:hover:text-white');
       });
-      const content = state.activeImpactTab === 'ordinary' ? (a.impactOrdinary || '暂无分析') : (a.impactWorld || '暂无分析');
+      const content = cleanPunctuation(state.activeImpactTab === 'ordinary' ? (a.impactOrdinary || '暂无分析') : (a.impactWorld || '暂无分析'));
       document.getElementById('modal-impact-content').textContent = content;
     }
 
@@ -1655,7 +1671,7 @@
       const today = getTodayISO();
       const md = `# 午间万象 · 永久收藏存档 (${today})\n\n共 ${list.length} 篇\n\n` + list.map((a, i) => {
         const srcs = (a.sources || []).map(s => typeof s === 'string' ? s : `- [${s.name || s.title}](${s.url})`).join('\n');
-        return `## ${i + 1}. ${a.title}\n- 日期：${a.date || '-'} | 地区：${a.regionLabel || '-'} | 分类：${a.category || '-'}\n\n${a.lead || ''}\n\n> **English Summary:** ${a.enSummary || '-'}\n\n${a.body || ''}\n\n${srcs}\n`;
+        return `## ${i + 1}. ${a.title}\n- 日期：${a.date || '-'} | 地区：${a.regionLabel || '-'} | 分类：${a.category || '-'}\n\n${a.lead || ''}\n\n> **English Summary:** ${a.enSummary || '-'}\n\n${(Array.isArray(a.body) ? a.body : [a.body || '']).map(p => cleanPunctuation(p)).filter(Boolean).join('\n\n')}\n\n${srcs}\n`;
       }).join('\n---\n\n');
       downloadTextFile(`午间万象-收藏存档-${today}.md`, md, 'text/markdown;charset=utf-8');
       showToast(`已导出 Markdown (${list.length} 篇)`);
@@ -2037,7 +2053,7 @@
         renderArticles();
         if (state.selectedArticleUid) {
           const a = findArticleByUid(state.selectedArticleUid);
-          if (a && a.enSummary) document.getElementById('modal-en-summary').innerHTML = renderClickableEnglish(a.enSummary);
+          if (a && a.enSummary) document.getElementById('modal-en-summary').innerHTML = renderClickableEnglish(cleanPunctuation(a.enSummary));
         }
         hideWordPopover();
         if (isNew) {
