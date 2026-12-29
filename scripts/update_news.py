@@ -44,7 +44,7 @@ RSS_FEEDS = {
 }
 
 
-TARGET_COUNTS = {"us": 4, "kr": 4, "eu": 4, "other": 3, "cn": 5}
+TARGET_COUNTS = {"us": 5, "kr": 5, "eu": 5, "other": 3, "cn": 6}
 REGION_LABELS = {
     "us": "🇺🇸 美国",
     "kr": "🇰🇷 韩国",
@@ -346,7 +346,7 @@ def invoke_llm_json(cfg: dict, prompt: str) -> dict:
         endpoint = f"{cfg['base_url']}/messages"
         payload = {
             "model": cfg["model"],
-            "max_tokens": 4096,
+            "max_tokens": 6144,
             "temperature": 0.6,
             "messages": [{"role": "user", "content": prompt}],
         }
@@ -371,7 +371,7 @@ def invoke_llm_json(cfg: dict, prompt: str) -> dict:
     endpoint = base_url if base_url.endswith("/chat/completions") else f"{base_url}/chat/completions"
     payload = {
         "model": cfg["model"],
-        "max_tokens": 4096,
+        "max_tokens": 6144,
         "temperature": 0.6,
         "messages": [
             {"role": "system", "content": "你是风趣通俗的中文时政主编，只返回合法的纯 JSON 对象，不要输出任何额外解释。"},
@@ -589,6 +589,40 @@ def build_fallback_articles_for_region(region: str, candidates: list, count: int
     return out
 
 
+
+
+COVER_THEMES = [
+    {
+        "path": "./assets/covers/cover-ai-tech.jpg",
+        "theme": "AI与硬核科技",
+        "keywords": ["AI", "人工智能", "大模型", "芯片", "半导体", "机器人", "算力", "科技", "量子", "太空", "火箭", "OpenAI", "英伟达", "谷歌", "苹果"],
+    },
+    {
+        "path": "./assets/covers/cover-economy.jpg",
+        "theme": "财经与市场",
+        "keywords": ["美联储", "央行", "降息", "加息", "关税", "股市", "通胀", "经济", "贸易", "GDP", "债券", "汇率", "财报", "金融", "投资"],
+    },
+    {
+        "path": "./assets/covers/cover-climate-nature.jpg",
+        "theme": "气候与自然",
+        "keywords": ["气候", "碳排", "新能源", "光伏", "核能", "风电", "极地", "高温", "暴雨", "环保", "生态", "地球", "地震", "海洋"],
+    },
+    {
+        "path": "./assets/covers/cover-diplomacy-city.jpg",
+        "theme": "外交与城市",
+        "keywords": ["峰会", "外交", "停火", "协议", "选举", "议会", "总统", "总理", "欧盟", "联合国", "制裁", "地缘", "安理会", "会谈"],
+    },
+    {
+        "path": "./assets/covers/cover-culture-life.jpg",
+        "theme": "人文与生活",
+        "keywords": ["文化", "电影", "音乐", "艺术", "旅游", "美食", "健康", "教育", "体育", "奥运", "趣闻", "消费", "生活", "博物馆"],
+    },
+    {
+        "path": "./assets/covers/cover-global.jpg",
+        "theme": "全球视野",
+        "keywords": ["全球", "世界", "国际", "美国", "韩国", "欧洲", "日本", "中国", "观察", "深度"],
+    },
+]
 
 
 def pick_daily_cover(headline: str, subtitle: str, articles: list, prev_cover: str, edition_num: int) -> tuple:
