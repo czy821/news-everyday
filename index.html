@@ -269,7 +269,7 @@
         <div class="bg-cardLight dark:bg-cardDark rounded-2xl ed-border ed-shadow p-4 flex flex-col justify-between">
           <div class="flex items-center justify-between">
             <span class="text-[11px] font-semibold text-neutral-500 dark:text-neutral-400">今日进度</span>
-            <span id="progress-badge" class="text-[10px] px-1.5 py-0.5 rounded bg-sage/15 text-sage font-semibold">0/20</span>
+            <span id="progress-badge" class="text-[10px] px-1.5 py-0.5 rounded bg-sage/15 text-sage font-semibold">0/24</span>
           </div>
           <div class="flex items-end justify-between mt-2">
             <div>
@@ -321,7 +321,7 @@
           </div>
           <div class="min-w-0 text-[11px] space-y-0.5">
             <div class="font-semibold truncate">严格 3:1 · 8:2</div>
-            <div id="ratio-intl" class="text-neutral-500 dark:text-neutral-400 truncate">国际 15 · 国内 5</div>
+            <div id="ratio-intl" class="text-neutral-500 dark:text-neutral-400 truncate">国际 18 · 国内 6</div>
             <div id="ratio-en-tip" class="text-tealDeep dark:text-teal-200 font-medium truncate">EN可点词·可朗读</div>
           </div>
         </div>
@@ -1557,7 +1557,7 @@
         if (total > 0 && readNow === total) {
           fireConfetti();
           playChime();
-          showToast('🎉 太棒了！今日 20 篇已全部读完！');
+          showToast('🎉 太棒了！今日 ${total} 篇已全部读完！');
         }
       }
       savePersistentState();
