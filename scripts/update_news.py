@@ -646,6 +646,24 @@ def pick_daily_cover(headline: str, subtitle: str, articles: list, prev_cover: s
     return chosen["path"], chosen["theme"]
 
 
+def clean_punctuation(text: str) -> str:
+    """清理中英文文本中偶发的重复或冲突标点（如 。， / ，。 / 。。 / 。, 等），保留省略号。"""
+    s = str(text or "").strip()
+    if not s:
+        return s
+    s = re.sub(r"([。！？])[,，、；;]+", r"\1", s)
+    s = re.sub(r"[,，、；;:：]+([。！？])", r"\1", s)
+    s = re.sub(r"。{2,}", "。", s)
+    s = re.sub(r"，{2,}", "，", s)
+    s = re.sub(r"、{2,}", "、", s)
+    s = re.sub(r"；{2,}", "；", s)
+    s = re.sub(r"，、|、，", "，", s)
+    s = re.sub(r",\s*,+", ",", s)
+    s = re.sub(r"\.\s*,|,\s*\.", ".", s)
+    s = re.sub(r"^[，,、；;。]+", "", s)
+    return s.strip()
+
+
 def main():
     dry_run = "--dry-run" in sys.argv
     now_cn = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8)))
