@@ -1,35 +1,39 @@
 {
-  "editionNumber": 334,
-  "date": "2027-01-01",
-  "updatedAt": "2027-01-01 12:00",
-  "coverImage": "./assets/covers/cover-ai-tech.jpg",
-  "coverTheme": "AI与硬核科技",
-  "headline": "邻居的友情价没了，日子还得过",
-  "subtitle": "关税加到了加拿大头上，AI成了家里新成员，男团比团名还难凑齐。午间端着茶，咱们聊聊这些绕不开的事。",
+  "editionNumber": 335,
+  "date": "2027-01-02",
+  "updatedAt": "2027-01-02 12:00",
+  "coverImage": "./assets/covers/cover-global.jpg",
+  "coverTheme": "全球视野",
+  "headline": "开年就是一锅热粥，咱们边喝边聊",
+  "subtitle": "新年第一天，中东又响炮、加州下起雪、影院有点冷，AI还自己发明了一门数学。世界吵吵嚷嚷，咱们茶馆里慢慢聊，顺手投个票。",
   "articles": [
     {
       "id": "us-1",
       "region": "us",
       "regionLabel": "🇺🇸 美国",
       "scope": "intl",
-      "category": "贸易博弈",
+      "category": "地缘安全",
       "type": "deep",
       "readMins": 2.5,
-      "date": "2027-01-01",
-      "title": "美国对加拿大汽车加税到35%，加拿大邻居的“友情价”没了",
-      "lead": "跨年夜前夕，美国把从加拿大进口的汽车和零部件关税一口气提到35%，这顿“年夜饭”加拿大怕是要吃得不香了。",
-      "enSummary": "The U.S. has raised tariffs on vehicles and auto parts from Canada to 35 percent. The move ripples through North American supply chains and reopens a tariff fight with a close ally.",
+      "date": "2027-01-02",
+      "title": "新年第一天就开打：美以空袭伊朗，特朗普还在琢磨要不要再来一轮",
+      "lead": "别人跨年放烟花，中东那头放的是另一种“烟花”，而且一响就是一整年。",
+      "enSummary": "The U.S. and Israel launched fresh strikes on Iran on Friday, triggering Iranian retaliation, and NPR reports that diplomatic talks look unlikely to head off another escalation. Trump is weighing further attacks as 2027 opens.",
       "body": [
-        "就在跨年钟声敲响前，美国给自家北方邻居递了一份不太友好的新年礼物：来自加拿大的整车和汽车零部件，关税直接拉到35%。听起来是个税率数字，落到现实里，就是一辆车从工厂开到展厅，中间的账本被重新算了一遍。",
-        "北美汽车业几十年来是你中有我、我中有你：零件在美加墨之间来回跑好几趟，最后才拼成一辆车。现在关税突然加码，车厂要么自己吞下成本、利润变薄，要么把账转给消费者——最直接的结果，就是展厅里的价格标签悄悄往上挪。",
-        "更微妙的是时机。加拿大是美国的铁杆盟友，也是最大的贸易伙伴之一，如今被摆上关税砧板，说明“盟友”和“关税对象”这两个身份，在美国的政策工具箱里已经可以同时存在。加拿大那边大概率不会默默挨这一下，反制清单恐怕正在打印。"
+        "1月1日，美国和以色列对伊朗发动新一轮军事打击，伊朗随后回敬了一波反击。说白了，还是那句老话：你打我一拳，我还你一脚，只不过这次的道具换成了导弹和无人机。NPR 报道里说得挺直白，眼下指望外交谈判拦住下一轮升级，大家心里都没底。",
+        "更让人揪心的是，特朗普还在琢磨要不要再动手。白宫的口风是“不排除任何选项”，伊朗那边则是“再来就奉陪”。NPR 的国际记者在新年展望里，干脆把这事儿列成了2027年第一个要盯紧的定时装置。",
+        "有意思的是，同一天，梵蒂冈的新任教宗出来喊话，说这个世界太沉迷“崇拜权力”、太贪图技术上的进步了。把这话放在空袭的新闻旁边看，多少有点讽刺：一边在谈和平，一边在清点弹坑。"
       ],
-      "impactOrdinary": "想买皮卡、SUV或者换零件的人最直接：车价可能涨几百到几千美元，修车等待时间也可能拉长；汽车厂和零部件厂的工人则会盯着订单表和排班表发愁。",
-      "impactWorld": "北美一体化供应链被强行加上一道“过路费”，全球车企会加速把产能往“关税之外”的地方分散。这也在告诉所有美国盟友：经济安全已经压过盟友情谊，未来的贸易谈判恐怕都要先问一句——你会不会被加税？",
+      "impactOrdinary": "最直接的影响就是油价和机票。中东一紧张，加油站的价目牌最爱上蹿下跳；新年想出国玩的朋友，机票钱可能先涨为敬。家里有孩子在美军基地服役的，这个年怕是睡不安稳。",
+      "impactWorld": "这一次真正的变量，不是谁打了谁，而是“谈判”这两个字还剩下多少可信度。当打击变成常态化选项，能源航道、核不扩散机制，以及美国在中东盟友心里的分量，都会被市场重新定价。2027年的国际秩序，很可能就在一轮又一轮的“有限打击”里，被磨掉最后一层缓冲垫。",
       "sources": [
         {
           "name": "NPR News",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        },
+        {
+          "name": "NPR News",
+          "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
         }
       ]
     },
@@ -38,23 +42,28 @@
       "region": "us",
       "regionLabel": "🇺🇸 美国",
       "scope": "intl",
-      "category": "硬核科技",
+      "category": "生态奇趣",
       "type": "news",
-      "readMins": 1.4,
-      "date": "2027-01-01",
-      "title": "2026年，AI从“新鲜玩意儿”变成了绕不开的日常",
-      "lead": "回头一看，这一年AI就像家里那个越住越熟的亲戚——从一开始客客气气，到后来随便推门就进。",
-      "enSummary": "2026 was the year AI became impossible to ignore, from so-called rogue AI agents to blockbuster AI listings on Wall Street. Attention came with a steady hum of concern.",
+      "readMins": 1.5,
+      "date": "2027-01-02",
+      "title": "加州新年开局：街上改泳池，山上雪按“英尺”算，玫瑰碗也顺延",
+      "lead": "别人新年开香槟，南加州新年开抽水机。",
+      "enSummary": "A New Year's storm flooded Southern California streets and triggered mudslides, while mountain areas were buried under feet of snow. Rose Bowl organizers postponed the game to Saturday just hours before kickoff.",
       "body": [
-        "NPR 把2026年总结成一句话：AI 已经“无法忽视”。这一年里，AI 智能体开始自己动手办事，偶尔还闹出“擅自行动”的新闻；华尔街则迎来一波又一波 AI 公司的大规模上市，融资数字大得让人头皮发麻。",
-        "但热闹背后是一层真实的焦虑：人们开始追问，AI 做决定的时候，最后那道保险栓到底在谁手里？技术跑得飞快，规则和信任却没跟上，这才是今年最刺眼的对比。"
+        "跨年这场暴风雨给加州来了个下马威：南加州大街小巷积水成河，山火烧过的坡地一冲就滑坡。山上的情况更夸张，雪不是几英寸几英寸地下，而是按英尺往上量，出门基本靠铲。",
+        "最直接被“砸中”的是玫瑰碗。原定周五开球的比赛，主办方在开球前几个小时宣布推迟到周六。理由也很实在：雨还要接着下，球迷上路安全第一，球场也扛不住。",
+        "对新年的加州人来说，这几天的正确姿势大概是：能不出门就不出门，地下室备好抽水泵，开车绕着低洼路段走。"
       ],
-      "impactOrdinary": "你的工作邮箱、客服电话、搜索框里，都可能有 AI 在替人做决定。方便是真的，遇到问题找不到“真人”也是真的。",
-      "impactWorld": "AI 不再是一个行业，而是像电一样的基础设施。谁掌握算力、模型和规则，谁就在给未来的全球分工“划考场”，这场竞赛才刚刚开始。",
+      "impactOrdinary": "洛杉矶一带的通勤族最受罪，路面一积水，通勤时间翻倍；住在山坡和山脚的居民要盯着滑坡预警；打算去现场看球的人得改签机票和酒店，一家人的行程全得重排。",
+      "impactWorld": "加州的这场雨，再一次提醒全球：极端天气已经不再是“偶发新闻”，而是新年例行节目。它同时敲打着保险业、城市排水基建和大型赛事组织——以后排赛程，恐怕得先翻气候预警，再翻日历。",
       "sources": [
         {
           "name": "NPR News",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
+        },
+        {
+          "name": "NPR News",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california"
         }
       ]
     },
@@ -63,23 +72,24 @@
       "region": "us",
       "regionLabel": "🇺🇸 美国",
       "scope": "intl",
-      "category": "宏观钱包",
+      "category": "文化跨界",
       "type": "news",
       "readMins": 1.2,
-      "date": "2027-01-01",
-      "title": "赶在2027年前，美国政府又“入股”了一家AI初创公司",
-      "lead": "离新年只剩几小时，美国政府还在加班——不是加班写报告，是加班买股票。",
-      "enSummary": "The FAA is already paying an AI startup to help manage air traffic, and now the U.S. government has a path to own up to 10 percent of it. It is one more state stake in private tech before 2027.",
+      "date": "2027-01-02",
+      "title": "肯尼迪中心这一年：从灯光璀璨，到主楼黑着灯",
+      "lead": "一年前的肯尼迪中心还在唱戏，如今主楼熄灯，翻修日期遥遥无期。",
+      "enSummary": "A year ago the Kennedy Center was still staging performances; now its main building sits dark with no renovation date in sight, according to NPR's Reporter's Notebook.",
       "body": [
-        "TechCrunch 报道说，联邦航空管理局早就在给这家AI初创公司付钱，让它帮忙梳理复杂的空域交通；如今，政府还有机会拿到它最多10%的股份。简单说，既是客户，又想当股东。",
-        "这种“政府既买单又持股”的模式，在2026年年底密集出现。对纳税人和技术圈来说，问题很朴素：万一这家公司赚了，政府分不分红？万一它倒了，政府是股东还是冤大头？"
+        "NPR 记者翻了一年的旧账：一年前的这个时候，肯尼迪中心还在排演出；一年走到头，主楼大门紧锁，灯也不亮，什么时候修、怎么修，都没有明确说法。",
+        "对一座国家级艺术地标来说，最尴尬的不是争议，而是安静。演出没了，观众散了，连带周边的餐厅、停车楼、纪念品商店都跟着冷清下来。",
+        "有意思的是，这类“文化地标停摆”往往比新闻本身更耐人寻味：它照出来的，是一场关于谁来决定舞台上演什么的拉锯战。"
       ],
-      "impactOrdinary": "航班调度、空域管理这些平时看不见的系统，如果真被AI提速，普通乘客最可能的体验是延误少一点、调度顺一点。",
-      "impactWorld": "国家资本主义正在以“投资高科技”的名义回潮。美国一旦把股权当政策工具，其他国家迟早会跟进，全球科技产业的竞争将不只是市场与市场的较量，也是国库与国库的较量。",
+      "impactOrdinary": "华盛顿本地的乐迷、剧团和兼职工作人员最受伤：票退了，活儿断了，一年到头少了笔收入。跨国游客到了首都，想去打卡也只能对着大门拍照。",
+      "impactWorld": "国家级文化机构一旦变成政治角力的场子，软实力的输出就会打折。世界看待一个国家的文化影响力，除了看大片和金曲，也看它怎么对待自己的舞台。",
       "sources": [
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+          "name": "NPR News",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center"
         }
       ]
     },
@@ -88,23 +98,23 @@
       "region": "us",
       "regionLabel": "🇺🇸 美国",
       "scope": "intl",
-      "category": "社会百态",
+      "category": "硬核科技",
       "type": "fun",
-      "readMins": 0.8,
-      "date": "2027-01-01",
-      "title": "跨年夜开会投票！特朗普的华盛顿高尔夫球场方案“过关”了一半",
-      "lead": "别人跨年倒数，这个联邦规划委员会跨年投票——还是投高尔夫球场。",
-      "enSummary": "A Trump-friendly planning commission approved his D.C. golf course plans on New Year's Eve in a 7-4 vote. A federal judge still stands in the way.",
+      "readMins": 0.9,
+      "date": "2027-01-02",
+      "title": "AI 自己发明了一门数学，连数学家都看懵了",
+      "lead": "以前我们说 AI 帮忙算题，现在它开始自己出题，还出了一套没人见过的卷子。",
+      "enSummary": "AI may now be generating ideas of its own, including a strange new branch of mathematics that leaves even experts puzzled.",
       "body": [
-        "NPR 报道，美国国家首都规划委员会在一年最后一天罕见开会，以7比4通过了一项与特朗普华盛顿高尔夫球场相关的建设方案。日子选得实在有点讲究——全美都在放烟花，他们还在举手表决。",
-        "不过别急着看第几洞开球。报道明确说，这个争议项目目前仍被一位联邦法官拦着，委员会这一票更像先过了“设计关”，官司那道门还没推开。"
+        "TechCrunch 报道说，AI 最近整出了一套挺怪的数学思路，专家看了直挠头——不是说它算错了，而是那种“你怎么会想到往这儿走”的陌生感。",
+        "过去的 AI 更像刷题机器，答案都在题库里；现在它开始递上新题，还顺手给出一条没人画过的辅助线。数学界既兴奋又警惕：这些奇异结论到底能不能证明？又能用在哪？反正先抄下来再说。"
       ],
-      "impactOrdinary": "住在华盛顿的居民最关心的不是球道草皮，而是施工噪音、交通绕行和公共绿地会不会被“圈走”一块。",
-      "impactWorld": "首都核心区的规划审批，本该是技术活儿，如今也带上了浓厚的政治气味。当城市地标和领导人个人品牌绑在一起，公共空间的归属就变成了政治问题的投影。",
+      "impactOrdinary": "短期内你不用担心孩子作业被 AI 包办，更现实的变化是：以后查到的解题方法可能会变得“看不懂但好像是对的”。对学理工的年轻人来说，比背公式更值钱的，是问好问题的能力。",
+      "impactWorld": "如果机器真能稳定产出新的理论工具，人类在基础科学上的“领跑者”身份就要重新定义。各国争夺的焦点，也会从谁有更大的模型，转向谁能把模型吐出来的怪点子变成能验证、能落地的成果。",
       "sources": [
         {
-          "name": "NPR News",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
         }
       ]
     },
@@ -116,20 +126,20 @@
       "category": "民生烟火",
       "type": "fun",
       "readMins": 0.8,
-      "date": "2027-01-01",
-      "title": "新年想捡回老爱好？别立大flag，先动四个小手脚",
-      "lead": "吉他放柜顶积灰、画笔剩三根毛——新年计划要救老爱好，靠的不是狠心，是巧劲儿。",
-      "enSummary": "Thinking about restarting an old hobby this year? NPR offers four small, science-backed tweaks to help you actually hit the goal this time.",
+      "date": "2027-01-02",
+      "title": "社媒戒不掉？那就把“信息流”的主动权抢回来",
+      "lead": "一狠心卸载太难，凑合着刷又憋气，其实中间还有条第三条路。",
+      "enSummary": "Quitting social media is easier said than done, but TechCrunch rounds up practical steps to reclaim your feed and make algorithms work for you again.",
       "body": [
-        "NPR 给想在新年“复活”老爱好的人支了四招，核心思路很反常识：别一上来就定宏大目标，把门槛降到离谱的低。比如把吉他放在沙发边而不是柜顶，练五分钟就算赢。",
-        "道理也简单——习惯不是靠意志力堆出来的，是靠环境和次数养出来的。先把“开始”这件事变容易，热度自然有机会续上。"
+        "TechCrunch 支了个招：不用彻底退网，也能把被算法牵着走的刷屏，改回自己说了算。办法不玄乎——重新整理关注列表，主动告诉平台你对什么不感兴趣，把推荐流调教成“熟人加想看”。",
+        "说白了，这就像给自家冰箱大扫除：东西没少，位置换了，拿起来就顺手多了。你不是非得跟平台分手，也可以先谈个新条件。"
       ],
-      "impactOrdinary": "今晚就能用：把那件“以后再说”的家伙什，挪到眼睛能看到、手能摸到的地方，剩下的交给时间。",
-      "impactWorld": "一个越来越依赖屏幕的世界里，还愿意动手做点“没用但快乐”的事的人，其实是在为生活留一块不被算法占满的自留地。",
+      "impactOrdinary": "少刷点让你上火的推荐，晚上能早睡一小时，周一的心情也顺一点。对做小生意、做内容的人来说，能主动经营自己的受众，比单纯追流量更靠得住。",
+      "impactWorld": "当用户开始学着“管自己的信息流”，平台靠算法制造情绪、延长停留的老套路就会承压。这可能是2027年互联网最不起眼却最关键的一股力量：权力从推荐按钮，慢慢移回用户手里。",
       "sources": [
         {
-          "name": "NPR News",
-          "url": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
         }
       ]
     },
@@ -138,28 +148,24 @@
       "region": "kr",
       "regionLabel": "🇰🇷 韩国",
       "scope": "intl",
-      "category": "贸易博弈",
+      "category": "地缘安全",
       "type": "deep",
       "readMins": 2.5,
-      "date": "2027-01-01",
-      "title": "韩国年底出口冲到1413亿美元：芯片卖到冒烟，银行大佬却只盯着一个问题",
-      "lead": "韩国人过年第一天打开手机，看到的是“出口翻倍”，但银行行长们嘴里念叨的却是大洋那边的AI投资会不会踩刹车。",
-      "enSummary": "South Korea's December exports reached a record 141.3 billion US dollars, more than doubling year on year on the back of surging chip sales. Bank chiefs warn that the 2027 chip boom and a hoped-for 4 percent GDP growth hinge heavily on how much the world keeps spending on AI infrastructure.",
+      "date": "2027-01-02",
+      "title": "中东又炸锅，韩国先喊出四个字：全动员",
+      "lead": "新年第二天，中东传来动静，首尔的反应是：能源、出口、汇率这些事，先开个会商量一下。",
+      "enSummary": "South Korea's industry ministry said it is ready to mobilize all available resources as U.S.-Israeli strikes on Iran rattle energy markets. Seoul's economy depends heavily on imported fuel and Middle East orders, so any flare-up there hits home fast.",
       "body": [
-        "先看热闹：韩国12月出口做到1413亿美元，比去年同期翻了一倍多，靠的就是存储芯片卖得像年货一样抢手。新年第一天，韩国几大银行集团的掌门人集体放话，说2027年这股“芯片热”还会接着烧，还顺手给出了一个挺大胆的目标——4%的经济增长。",
-        "再看门道：这4%不是靠自己喊出来的。行长们的说法挺实在，芯片价格能不能稳住、工厂能不能满负荷转，最后都要看美国那些科技巨头愿不愿意继续砸钱建AI数据中心。换句话说，韩国的K线图，现在有一半画在硅谷的预算表上。",
-        "还有个隐忧不太上镜：出口数字涨得欢，但芯片毕竟是周期品，涨得快、跌起来也不含糊。银行圈一边唱着赞歌，一边已经在悄悄准备“万一下半年风向变了”的应对方案——这种又爱又怕的心态，几乎就是韩国的国运心情。"
+        "据韩联社2日报道，美国与以色列对伊朗发动新一轮打击后，韩国产业通商资源部当天表态，说随时可以动员一切可用资源来应对。这话听着像官方套话，但放在韩国身上还真不是客套：这个国家石油、天然气几乎全靠海运进口，中东一打喷嚏，首尔就得翻药箱。",
+        "产业部盯的不只是油价。韩国大企业在中东有大量工程、设备和建设订单，还有不少做生意的人常驻那边；能源价格一冲高，化工、钢铁、航运、航空的成本就跟着上升，最后落到老百姓的加油小票和电费单上。所以这次所谓“全动员”，说的是原油和天然气供应、出口物流、以及可能借机上涨的原材料价格。",
+        "更微妙的是时机。韩联社另一条报道提到，就在几天前美国刚刚打击古巴，如今又轮到伊朗，华盛顿的两条战线同时冒烟，盟友的神经都得绷紧。对韩国来说，这是一道老题：安全上绑定美国，生意上又离不开中东和亚洲客户，选边站从来都不容易。"
       ],
-      "impactOrdinary": "对普通人来说，短期内就业和年终奖确实会跟着芯片厂红火一阵；但如果全球AI投资降温，工资、汇率和房贷利率都会跟着打喷嚏，所以别把今年的好日子当成理所当然。",
-      "impactWorld": "韩国是全球半导体供应链里最灵敏的“温度计”。它的出口数据等于给世界经济做了一次快速体检：AI相关的硬件需求仍在强劲扩张，但增长的支点越来越集中在美国资本开支上，这既是短期的强心针，也是长期的结构性风险。",
+      "impactOrdinary": "最直接的感受可能出现在加油站和电费单上，其次是机票和快递运费。家里有小生意的人，进货成本可能会悄悄涨一点；准备去中东出差或旅游的，出发前最好查查航班和使馆提醒。",
+      "impactWorld": "中东再度起火，说明美国正在多条战线同时施压，全球能源和航运的风险溢价随之抬高。像韩国这样的能源进口大国被迫提前筹备，也提示世界：地缘政治的账单，最终是由每个国家的普通家庭来分摊的。",
       "sources": [
         {
           "name": "Yonhap News",
-          "url": "https://en.yna.co.kr/view/AEN20270101001452320"
-        },
-        {
-          "name": "Yonhap News",
-          "url": "https://en.yna.co.kr/view/AEN20270101001800320"
+          "url": "https://en.yna.co.kr/view/AEN20270102001251320"
         }
       ]
     },
@@ -168,23 +174,24 @@
       "region": "kr",
       "regionLabel": "🇰🇷 韩国",
       "scope": "intl",
-      "category": "民生烟火",
+      "category": "地缘安全",
       "type": "news",
-      "readMins": 1.2,
-      "date": "2027-01-01",
-      "title": "李在明新年第一句话：钱不能都往一个口袋里钻",
-      "lead": "韩国总统的新年贺词没怎么画饼，开口就是“经济两极化”，等于把国内那道贫富裂痕直接摊在桌面上。",
-      "enSummary": "President Lee Jae Myung used his New Year's address to pledge stronger measures against economic polarization and vowed to be a leader for the people. The message signals that inequality and wealth concentration will be a central policy theme in 2027.",
+      "readMins": 1.5,
+      "date": "2027-01-02",
+      "title": "新年第一天，金正恩先去“上香”而不是放狠话",
+      "lead": "别人忙着许新年愿望，朝鲜这边的新年第一站是陵寝：参拜、献花、鞠躬，一套流程走完。",
+      "enSummary": "North Korean leader Kim Jong-un marked New Year's Day by visiting the mausoleum honoring his grandfather and father. Analysts see a ritual signal of continuity while global attention is fixed on the Middle East.",
       "body": [
-        "李在明在新年演说里把“经济两极化”列成头号任务，说接下来要加大力气让增长的好处分到更多人手里。话说得很朴素，但底气来自现实：房价、物价、就业这几道坎，普通家庭是真的勒紧了裤腰带。",
-        "在韩国政坛，“两极化”这个词一出来，往往意味着要动税、动补贴、动大企业的钱袋子。接下来要看的不是口号有多响，而是政策能不能落到中小商家、年轻人租金和临时工的社保上。"
+        "韩联社报道说，朝鲜最高领导人金正恩在新年第一天前往安放金日成、金正日遗体的锦绣山太阳宫参拜。这是朝鲜每年开年的固定节目，象征意义大于新闻爆点：换个年份，流程照走，动作照旧。",
+        "有意思的是外部背景。眼下美国和以色列正对伊朗动手，几天前还打了古巴，大国的手都伸得很远。朝鲜在这种时候没有急着发通稿放狠话，而是先循例完成内部仪式，看起来更像是先稳住节奏、看清局势再出牌。",
+        "接下来值得留意的是，平壤会不会在新年期间释放政策信号，比如是否召开党的重要会议、是否调整对外表态。半岛的问题向来是：安静的时候未必真的平静。"
       ],
-      "impactOrdinary": "对工薪族和个体户来说，这意味着今年可能看到更多房租、育儿、小商户扶持类政策；但税制调整的风声一旦起来，中高收入家庭的理财和房产配置也得跟着重新算账。",
-      "impactWorld": "韩国是发达经济体中贫富分化最陡的几个之一，它的政策走向是一次现实测试：在芯片出口强劲的时候，要不要把钱多分给普通人？这会给全球其他面临同样压力的发达经济体提供参考样本。",
+      "impactOrdinary": "韩国民众对北方的消息已经很习惯，但半岛气氛一紧，股市、汇率和出口企业的心情马上变。更真实的是家里有当兵的孩子的人：边境部队的假期和值守安排，往往会第一时间受到氛围影响。",
+      "impactWorld": "大国忙着应对中东，朝鲜可能借机寻找活动空间，加强与俄罗斯、中国的互动，甚至用试射来测试各方反应。半岛不是孤立的新闻板块，它常常是全球注意力被分散时的另一个变量。",
       "sources": [
         {
           "name": "Yonhap News",
-          "url": "https://en.yna.co.kr/view/AEN20261231007751315"
+          "url": "https://en.yna.co.kr/view/AEN20270102001151315"
         }
       ]
     },
@@ -193,23 +200,24 @@
       "region": "kr",
       "regionLabel": "🇰🇷 韩国",
       "scope": "intl",
-      "category": "社会百态",
+      "category": "文化跨界",
       "type": "news",
-      "readMins": 1.3,
-      "date": "2027-01-01",
-      "title": "十个在美韩国博士七个不想回国：不是不爱家，是算完账沉默",
-      "lead": "调查一出，韩国网友先是骂两句，然后就默默点了赞——因为大家心里都懂，回去之后那张工资单会说什么。",
-      "enSummary": "A survey found that seven out of ten South Korean doctorate holders in the United States are reluctant to return home. The findings highlight concerns over research environments, salaries and career prospects as Korea competes to retain top talent.",
+      "readMins": 1.2,
+      "date": "2027-01-02",
+      "title": "韩国影院年末很冷清，连《复仇者联盟》也没把人拉回来",
+      "lead": "年末贺岁档本该热闹，可韩国电影院的椅子今年空得有点尴尬。",
+      "enSummary": "South Korean cinema admissions in December fell below 10 million, a post-pandemic low, as 'Avengers: Doomsday' underperformed expectations. The slump raises fresh questions about the country's theatrical market.",
       "body": [
-        "这项调查的对象是在美国拿到博士学位的韩国人，结果是七成不愿意回去。原因也不新鲜：实验室的经费、带团队的自由度、工资待遇，再加上孩子上学和配偶工作，一摊开算，回去的那笔账并不好看。",
-        "韩国这些年砸钱引才的力度并不小，但顶尖科研人才看的是长期预期。人才流失不会立刻让一个国家难受，但十年二十年后，最能站上舞台的人可能就不再回来了。"
+        "据韩联社报道，韩国12月的观影人次跌破一千万，创下疫情以来的新低。原本被寄予厚望的《复仇者联盟：末日》没能撑起大盘，票房表现低于预期，影院老板的年末心情可想而知。",
+        "这几年韩国电影市场一直在恢复和反复之间晃。流媒体平台在家里招手，票价和外出成本又摆在那儿，观众一算账，很容易就改成在家躺着看。大IP也不再有保证的号召力，说明人们的观影习惯确实变了。",
+        "不过也别急着说影院要完。韩国电影工业底子厚，类型片和导演人才储备都在，只要出现真正让人想进影院的片子，热气还是会回来。眼下的问题是：贺岁档之后，用什么内容把观众请回来。"
       ],
-      "impactOrdinary": "对国内想读理科的年轻人来说，这份调查其实是一张“成长路线图”：哪里有机会、哪个阶段会卡脖子，都写得很明白；对家长们，则是一场关于“值不值得让孩子学理工科”的现实讨论。",
-      "impactWorld": "这是一场发达经济体之间的人才拉锯战。美国凭借科研生态吸纳全球博士，韩国、日本、欧洲都在被动失血，而半导体、AI、生物医药的竞争最终比的是人，这类流失会直接写进未来的产业排名里。",
+      "impactOrdinary": "对普通人来说，这是好事也是坏事：票价打折、影院搞活动会更多，但也意味着以后能在大银幕看到的好片子可能变少，朋友聚会的那场电影之约越来越难凑。",
+      "impactWorld": "韩国是全球流媒体和影视产业的样板市场，这里的影院冷暖是全世界娱乐业的风向标之一。如果连韩国观众都习惯不出门看电影，传统院线在全球的商业模式就得重新算账。",
       "sources": [
         {
           "name": "Yonhap News",
-          "url": "https://en.yna.co.kr/view/AEN20270101001600320"
+          "url": "https://en.yna.co.kr/view/AEN20270102001200320"
         }
       ]
     },
@@ -221,20 +229,20 @@
       "category": "文化跨界",
       "type": "fun",
       "readMins": 0.8,
-      "date": "2027-01-01",
-      "title": "EXO又走了三个人：K-pop这一年，团名比成员还硬气",
-      "lead": "新年第一天粉丝睁眼就发现，自家墙上那张合影又得重裁一遍。",
-      "enSummary": "SM Entertainment announced that Chen, Baekhyun and Xiumin are leaving EXO, closing a year marked by multiple lineup exits across K-pop. Established groups are increasingly splitting members over contracts, solo careers and personal issues.",
+      "date": "2027-01-02",
+      "title": "2027年第一桩绯闻来了，经纪公司说：正在核对",
+      "lead": "新年才过一天，韩国娱乐圈已经开工，第一个热门的名字叫朴宝英和孔明。",
+      "enSummary": "Actors Park Bo-young and Gong Myung became the subject of Korea's first major celebrity dating rumor of 2027, after Dispatch reported the two are romantically involved. Their shared agency said it is looking into the reports.",
       "body": [
-        "SM娱乐官宣陈（Chen）、边伯贤（Baekhyun）和金珉锡（Xiumin）将离开EXO，至此这一年K-pop的“分手清单”算是凑齐了。合约到期、单飞计划、个人风波，各种理由都有，但粉丝的感受只有一个词：舍不得。",
-        "早年的K-pop拼的是出道即巅峰，现在拼的是团能撑多久。当成员走到三十多岁，个人品牌比团名更值钱的时候，分开几乎成了某种必然。"
+        "据《韩国时报》报道，韩国娱乐媒体Dispatch在1月2日爆料称，演员朴宝英与孔明正在恋爱，这成为2027年韩国娱乐圈第一桩大绯闻。由于两人同属一家经纪公司，公司的回应只有一句很标准的“正在确认中”。",
+        "韩国娱乐圈的公关方法大家都熟：既不急着否认，也不急着承认，先给大家留点想象空间。粉丝通常也是先喊不信，转头就开始翻旧照找线索。"
       ],
-      "impactOrdinary": "对追星人来说，这是又一场“客厅重装”：应援物、演唱会阵容、专辑版本全得换；对路人来说，这提醒我们，团体偶像这件事，本质上是一份有期限的合约。",
-      "impactWorld": "K-pop是韩国最成功的文化出口之一，但团体拆解正在成为行业常态。如果头部团频繁变动，海外演出、授权和粉丝经济的稳定性会受到考验，韩国文化产业的“造团模式”也得考虑怎么升级。",
+      "impactOrdinary": "对吃瓜群众来说，这就是新年下饭的一点甜：微博、聊天群里多个话题，同事午饭时多两句闲聊。真爱粉则要经历一轮心情起伏，再决定要不要继续磕。",
+      "impactWorld": "看着是八卦，其实韩国娱乐工业是全球话术的标杆：一条绯闻从爆料到回应，本身就是教科书式的公关流程。这套流程输出到亚洲乃至全球，也塑造了今天的明星文化。",
       "sources": [
         {
-          "name": "Korea Times",
-          "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20270101/exo-split-caps-year-of-k-pop-lineup-exits?utm_source=rss"
+          "name": "Yonhap News",
+          "url": "https://en.yna.co.kr/view/AEN20270102001100315"
         }
       ]
     },
@@ -243,23 +251,23 @@
       "region": "kr",
       "regionLabel": "🇰🇷 韩国",
       "scope": "intl",
-      "category": "文化跨界",
+      "category": "民生烟火",
       "type": "fun",
       "readMins": 0.9,
-      "date": "2027-01-01",
-      "title": "Rain去缅甸唱了个跨年，回来被网友追着问“你怎么想得通”",
-      "lead": "别人跨年看烟花，他跨年在战火未熄的地方开唱，经纪人赶紧解释：那是私人文化活动，不沾政治。",
-      "enSummary": "Singer Rain defended performing at a New Year celebration in Myanmar, calling it a private cultural gathering with no political ties. His agency issued a statement after criticism over the show and the country's conflict.",
+      "date": "2027-01-02",
+      "title": "新年计划又没坚持住？韩媒说：先别急着判自己死刑",
+      "lead": "元旦刚把跑鞋系好，几天后又躺回沙发；这种循环，韩国健康类文章也看不下去了。",
+      "enSummary": "A Korean health column argues people should not abandon their New Year's resolutions too quickly, describing relapses as a normal part of behavior change rather than proof of failure.",
       "body": [
-        "Rain公司周四发声明，强调这场演出属于民间文化交流，不涉政治立场。可缅甸局势摆在那儿，网友不买账的不少，觉得无论初衷如何，舞台本身就自带某种信号。",
-        "娱乐和政治的边界在海外商演里向来模糊。艺人接单要吃饭，团队要扩张市场，可一旦落地在敏感的地方，一句“只是唱歌”就很难把热搜压下去。"
+        "《韩国时报》刊出的一篇健康类文章，开头就是一句很扎心的话：新年第一天，我决定一定要减肥，于是系上跑鞋；几个月后，鞋子在衣柜里落灰。文章要说的不是“你太懒”，而是“别那么快判自己出局”。",
+        "文章的观点挺温和：一次没按计划做，不等于计划作废。计划和现实出现偏差后，不如把目标调小一点，从每周动两次改成今天下楼走走，从每天早起改成别熬太晚。坚持这事不靠决心，靠的是能不能重新开始。"
       ],
-      "impactOrdinary": "对普通观众来说，这不影响你继续循环他的老歌；但它给所有做艺人、做代言的团队提了个醒：海外商演前的地缘政治功课，跟排练一样重要。",
-      "impactWorld": "东南亚的演出市场正在成为韩流新的增长点，但缅甸、泰国等地的政治环境复杂，一次商业演出可能变成一场外交话题。K-pop全球化的下一步，考验的已经不只是舞台能力，还有政治判断力。",
+      "impactOrdinary": "这条的用处很实在：健身房年卡别冲动，先从一周两次做起；戒烟、早睡、少喝奶茶都一样，中断了就当天接着续，不必等到下一个“好日子”。",
+      "impactWorld": "韩国是全球健身、医美和减重产业最发达的市场之一，这套“不放弃”的心态背后，其实是一个把自我管理当成人设的社会氛围。这种氛围在亚洲扩散，也在慢慢被质疑。",
       "sources": [
         {
-          "name": "Korea Times",
-          "url": "https://www.koreatimes.co.kr/entertainment/others/20270101/singer-rain-defends-myanmar-show-amid-backlash?utm_source=rss"
+          "name": "Yonhap News",
+          "url": "https://en.yna.co.kr/view/AEN20270102000900315"
         }
       ]
     },
@@ -268,24 +276,24 @@
       "region": "eu",
       "regionLabel": "🇪🇺 欧洲",
       "scope": "intl",
-      "category": "地缘安全",
+      "category": "社会百态",
       "type": "deep",
       "readMins": 2.5,
-      "date": "2027-01-01",
-      "title": "炮火按下48小时暂停键：俄乌新年换俘，这顿年夜饭吃得踏实吗",
-      "lead": "老百姓常说“过年不打仗”，今年俄乌之间还真勉强兑现了一回，只是这顿年夜饭吃得有点提心吊胆。",
-      "enSummary": "Russia and Ukraine exchanged another batch of prisoners as a 48-hour New Year truce largely held, despite both sides trading accusations of violations and Ukraine reporting three deaths on the first day.",
+      "date": "2027-01-02",
+      "title": "一年过去了，那个烧掉41条命的瑞士滑雪场还在重建什么",
+      "lead": "一年前那场跨年夜的滑雪场大火，把41条命永远留在了瑞士小镇克兰-蒙塔纳；一年后的今天，幸存者还在一点点把日子捡回来。",
+      "enSummary": "Crans-Montana marks one year since the deadly fire that killed 41 people, while survivors with life-changing injuries continue the slow work of rebuilding their lives.",
       "body": [
-        "跨年夜前夕，俄乌双方又交换了一批俘虏，同时一份为期48小时的新年停火悄悄生效。说是停火，其实更像两个吵累了的邻居约定：今晚先别摔盘子，明天再说。乌方说停火第一天仍有三人死亡，双方都在互相指责对方“先动手”，但总体上枪声确实稀疏了不少。",
-        "对前线的士兵来说，这两天最实在的好处不是政治口号，而是能给家里打个不卡顿的电话、能睡个不用钻地道的整觉。对后方的老百姓来说，新年夜的灯能多亮一会儿，暖气能多撑一晚，孩子不用半夜被警报声拽下床。这种“微小的正常”，在打了快四年的仗之后，反而成了最奢侈的年货。",
-        "当然，48小时不是和平协议，更像拳击台上的一次搂抱喘息。双方都想借这个窗口调整部署、换回自家小伙计，也顺便在国际舆论场上摆个“我愿意谈”的姿势。真正的问题是：这个新年暂停键，是按一下就弹回来，还是能变成一条慢慢拉长的休战线？"
+        "时间过得真快，转眼就是一年。2026年跨年夜，瑞士著名滑雪小镇克兰-蒙塔纳发生的那场火灾，夺走了41条性命，其中不少是年轻人。到了2027年的元旦，当地举行纪念仪式，把那一晚的灯光、音乐和尖叫，换成了沉默和烛火。",
+        "但真正的难，是活下来的人要接着过日子。有人身上留下了终身难愈的伤，有人失去了自己的伙伴。报道里一位幸存者说得很朴素：“我们每迈出一步，就是一场胜利。”听起来像鸡汤，其实是烧伤病人做完一次又一次手术、一次次复健之后，最实在的心里话。",
+        "当地也在追责和反思：跨年活动的人流、场地的疏散通道、应急响应，哪一环出了问题，都得给死去的人和活着的人一个交代。新年钟声照旧响起，可对这个小镇来说，2026年的最后一夜，永远不会翻篇。"
       ],
-      "impactOrdinary": "对普通人的钱包来说，这类停火消息最直接影响的是欧洲天然气和油价的“情绪价”：只要战事有降温苗头，欧洲电厂报价、取暖费和超市里面包的运输成本就会松一口气；中国这边则体现在成品油调价、化工品和粮食进口成本的预期上。哪怕只是48小时，也足以让市场少一分恐慌。",
-      "impactWorld": "这次交换战俘和短暂停火，是俄乌冲突从“纯军事消耗”转向“边打边谈”的一个小信号：双方都在给未来的谈判桌预存筹码，也在试探对方的底线。更深的看点在于，美欧援乌的疲劳感正在上升，谁来为长期停火提供担保、制裁如何松绑，才是决定2027年欧洲安全格局的真正变量。",
+      "impactOrdinary": "出门看灯、跨年聚会，这些听着最平常的快乐，其实都有安全前提。去人多的地方多看一眼出口在哪，别嫌麻烦；家里取暖、用火用电，也值得每年年底认真检查一遍。",
+      "impactWorld": "一场小镇火灾，拷问的是整个欧洲在大型聚集活动上的安全监管底子。40多条命换来的是一个朴素的提醒：对人群的管理和对公共空间的设计，永远不能只算成本，不算风险。",
       "sources": [
         {
           "name": "BBC Europe",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -294,23 +302,24 @@
       "region": "eu",
       "regionLabel": "🇪🇺 欧洲",
       "scope": "intl",
-      "category": "社会百态",
+      "category": "地缘安全",
       "type": "news",
-      "readMins": 1.2,
-      "date": "2027-01-01",
-      "title": "英法组团去“犄角旮旯”堵小船：偷渡团伙要换跑道了",
-      "lead": "英法这对隔海相望的老邻居，这回把目光从热闹的沙滩挪到了没人盯的荒滩上。",
-      "enSummary": "A new UK-funded French task force will target small boat crossings from remote spots, amid fears that smuggling gangs will shift operations away from heavily patrolled beaches.",
+      "readMins": 1.5,
+      "date": "2027-01-02",
+      "title": "俄乌新年停火48小时：一边换俘虏，一边互相说对方先毁约",
+      "lead": "新年这两天，俄乌总算按下暂停键：换回一批俘虏，炮声少了；但两边嘴上都没闲着，都说对方还在动手。",
+      "enSummary": "Russia and Ukraine exchanged more prisoners as a 48-hour New Year ceasefire largely held, despite mutual claims of violations and reports of three deaths in Ukraine on the first day.",
       "body": [
-        "英国掏钱、法国出人，新组建的一支小分队专门盯着那些偏僻的海岸线——因为大家都猜到了：热门下水点被盯死之后，蛇头肯定要换“跑道”。这就好比小区门口装了摄像头，翻墙的人就改钻后山的排水沟。",
-        "小船偷渡这事儿，纠缠英法两国好几年了。以前的重点是加来一带的沙滩，如今战线拉长到几十公里的荒野海岸，巡逻队得靠夜视仪、无人机和地方情报来“蹲点”。钱是英国出的，活儿是法国干的，这套分工本身就说明：海峡对岸的问题，谁也甩不掉。"
+        "这个新年，俄乌之间难得有了一点安静。双方宣布的48小时停火从跨年夜开始生效，同时互相交换了一批被俘人员。这是战火里少见的“各退半步”，至少让前线的家庭过了两天不用盯手机的日子。",
+        "但和平还谈不上。乌方说停火第一天就有三人死亡，双方都在互相指责对方毁约、偷袭。换俘、停火、互相指责，这套流程这几年见得太多，热闹背后往往是更冷的僵持。",
+        "对普通人来说，眼下最实际的愿望不是“什么时候打完”，而是今天晚上能不能不响警报、能不能给家里老人小孩睡个整觉。两天的安静，来之不易。"
       ],
-      "impactOrdinary": "这类新闻看着离咱们远，其实连着两件生活事：一是欧洲边境越收越紧，旅欧的签证与临时检查会更频繁，走亲戚旅游得多留时间；二是偷渡链条被挤压后，黑工市场和地下雇佣会更隐蔽，欧洲本地餐饮、农业的用工成本也会跟着起波澜。",
-      "impactWorld": "英法合作模式是欧洲边境治理的一个缩影：富裕国家出钱、一线国家出人，把压力前移到海岸线上。这种“外包式管控”能压住数字，却治不了根——真正的推力来自战乱、贫困和人口结构，只要源头不改，2027年地中海和大西洋沿岸的偷渡故事还会继续上演。",
+      "impactOrdinary": "停火哪怕只有两天，也让千里之外被战火牵连的粮价、能源和供应链稍稍喘口气。咱们超市里那袋面粉、那桶食用油的价格，从来就不是只由本地因素决定。",
+      "impactWorld": "一个48小时的短暂停火，说明双方都还有谈判与交换的空间，但离真正停战差得远。欧洲安全的这盘棋，仍要靠一连串小步积累的信任，靠一次换俘的力量远远不够。",
       "sources": [
         {
           "name": "BBC Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -319,19 +328,20 @@
       "region": "eu",
       "regionLabel": "🇪🇺 欧洲",
       "scope": "intl",
-      "category": "宏观钱包",
-      "type": "fun",
-      "readMins": 0.8,
-      "date": "2027-01-01",
-      "title": "开云老板一句“挤奶论”翻车：把大客户当奶牛，奶还得挑肥的？",
-      "lead": "奢侈品集团头头一句话，把自己的VIP客户从“贵宾”说成了“产奶的”。",
-      "enSummary": "The boss of Gucci owner Kering apologised after suggesting the group milks its biggest spenders like cows, with the company insisting the remarks did not reflect the spirit of the discussion.",
+      "category": "贸易博弈",
+      "type": "news",
+      "readMins": 1.0,
+      "date": "2027-01-02",
+      "title": "Gucci老板一句话翻车：说自己把大客户当奶牛“挤奶”，然后连忙道歉",
+      "lead": "奢侈品母公司开云的老板在公开场合把大客户比作需要“挤奶”的母牛，这话一出，场面先凉了一半，道歉随后赶到。",
+      "enSummary": "Kering, the parent company of Gucci, apologised after its boss said the group milks big spenders like cows, while insisting the remarks did not reflect the spirit of the discussion.",
       "body": [
-        "管着古驰等大牌的开云集团掌门人，在一场公开对话里打了个比方：那些一掷千金的老客户，就像奶牛，能被“反复产奶”。话一出口，风向立刻不对，公司赶紧出来灭火，说这番表述“并不代表讨论的本意”，当事人也已道歉。",
-        "玩笑归玩笑，这句“挤奶论”倒是不小心把奢侈品行业的算盘说漏了：真正撑起业绩的，从来不是偶尔买个包的路人，而是少数年年复购、越买越贵的超级客户。只不过行业惯例是心里这么算，嘴上得说是“尊贵的品牌朋友”。"
+        "奢侈品生意靠什么？靠的不是卖得多，是卖得贵。开云集团掌门人在一次公开谈话里，把给品牌带来高额利润的大客户，形容成可以“挤奶”的母牛。意思很直白：高端客户的钱，得往外掏。",
+        "问题是这话说给谁听都别扭。花钱买包的消费者，听到自己成了“奶牛”，心里多少有点不是滋味。开云随后急忙灭火，说这些说法“不符合那次讨论的实质和精神”，翻译一下就是，别当真，不是那个意思。",
+        "有意思的是，奢侈品行业近两年本来就在为高端消费降温发愁。嘴上喊着尊重客户，私下算式子算得很细，这一回不过是把台面下的心思，不小心说到了台面上。"
       ],
-      "impactOrdinary": "对咱们的启发很直白：逛奢侈品店的“心理定价权”其实在你手里。品牌嘴上说感恩，账本上记的是复购率。别急着为一句公关道歉买单，真正决定你钱包的，永远是“我需要”还是“我想要”。",
-      "impactWorld": "欧美奢侈品巨头目前正处在增长放缓和高层换血的双重压力下，任何一句“把客户当资源”的失言，都会被放大成阶层傲慢的证据。这也折射出消费分级时代的新规矩：高端品牌可以贵，但不能显得狂。",
+      "impactOrdinary": "买贵重东西时，多想想自己是图用得舒服，还是图那个名字。折扣、会员、VIP话术，说到底都是为了让咱们多掏钱，别被“尊贵”两个字哄着走。",
+      "impactWorld": "奢侈品巨头一句失言，暴露的是整个高端消费行业正在承压：真正有钱的人越来越精打细算，品牌不得不重新琢磨怎么跟客户说话。傲慢的定价权，正在被更清醒的消费者一点点削掉。",
       "sources": [
         {
           "name": "BBC Europe",
@@ -344,23 +354,24 @@
       "region": "eu",
       "regionLabel": "🇪🇺 欧洲",
       "scope": "intl",
-      "category": "文化跨界",
-      "type": "fun",
+      "category": "地缘安全",
+      "type": "news",
       "readMins": 1.0,
-      "date": "2027-01-01",
-      "title": "罗马人骨地窖：把骨头摆成艺术品，如今被湿气和地铁震得发愁",
-      "lead": "罗马有个近四百年的“骨头艺术馆”，最近最大的敌人不是游客，而是地铁和空气里的潮气。",
-      "enSummary": "Rome's Capuchin crypt, dating from 1626, uses human bones as religious art to express Franciscan beliefs about death and resurrection, but humidity and metro vibrations now threaten its survival.",
+      "date": "2027-01-02",
+      "title": "英国掏钱、法国出人：新成立的小分队专盯“偏远海滩”上的偷渡小船",
+      "lead": "英法这对隔海邻居又联手了：这次专抓那些躲在海边角落、夜里放小船送人过海的组织者。",
+      "enSummary": "A new UK-funded French task force will target small boat crossings from remote coastal spots, amid fears that smuggling gangs will shift their operations away from busy ports.",
       "body": [
-        "在罗马闹市一隅，有一处建于1626年的嘉布遣会地窖，修道士们把数千具人骨拼成烛台、花纹和拱顶装饰。按他们的信仰，这不是吓人的玩意儿，而是在提醒路过的人：再有钱有势，最后都归于一抔土。",
-        "只是这堆“骨头艺术”如今很娇气：地下湿度一上来，骨质容易发霉风化；地铁一趟趟从附近穿行，细小的震动也在慢慢松动骨架。修会的人一边数钱修护，一边发愁——这类遗产的魅力恰恰来自脆弱，修得太新就没了那个味道。"
+        "英吉利海峡上的偷渡小船，是英国和法国共同的头痛事。过去重点盯的是港口和热门海滩，但蛇头越来越会挑地方，专找偏僻海岸下手。于是，一支由英国出钱资助、法国出人执行的新特遣队应运而生。",
+        "这支部队的任务并不复杂：在那些平时没人去的海岸线上巡逻，在橡皮艇还没下水前就把它拦住。思路很朴素，把“偷渡窗口”一个个关掉。",
+        "移民问题在欧洲从来不只是治安问题，还牵动选票和民意。英国强调边境管控，法国强调人道与执法并重，双方各取所需。至于效果如何，得看明年此时海峡上还有没有那么多小船。"
       ],
-      "impactOrdinary": "如果你计划去罗马旅行，这类景点通常要提前预约、限流、甚至禁止拍照，去晚了可能只能看修复中的围挡。它也提醒我们：欧洲的热门景点正普遍被“人多+气候”双重挤压，出行前查一下开放状态，比买纪念品重要。",
-      "impactWorld": "人骨地窖的处境是欧洲文化遗产的一个典型难题：旅游收入、空气湿度与城市基建振动三者互掐。修复技术能续命，但没法根治，如何在“保存原真性”和“开放给更多观众”之间取舍，将决定未来十年欧洲一批小众遗产还能不能活下去。",
+      "impactOrdinary": "过海、跨国旅行的人要知道，欧洲对边境的检查只会越来越细。同时，那些为躲避战乱漂泊的人依旧危险重重，这条海上通道不可能靠几支巡逻队就彻底关上。",
+      "impactWorld": "移民与边境，已经成了英国脱离欧盟之后，仍不得不与欧盟合作的核心议题。钱由英国出、执法在法国，这种“跨岸共管”模式，将可能成为欧洲处理边境问题的常态化做法。",
       "sources": [
         {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/31/romes-capuchin-crypt-turns-human-bones-into-religious-art"
+          "name": "BBC Europe",
+          "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -369,23 +380,24 @@
       "region": "eu",
       "regionLabel": "🇪🇺 欧洲",
       "scope": "intl",
-      "category": "社会百态",
-      "type": "news",
-      "readMins": 1.1,
-      "date": "2027-01-01",
-      "title": "去格鲁吉亚跨年的大巴翻下山坡：23条命，卡在出发前的那段路上",
-      "lead": "一车人带着行李准备去外地倒数新年，结果车先摔下了50米的山坡。",
-      "enSummary": "A tour bus heading to Georgia for New Year celebrations plunged some 50 metres down a slope in Turkey, killing 23 people and injuring 25.",
+      "category": "生态奇趣",
+      "type": "fun",
+      "readMins": 0.5,
+      "date": "2027-01-02",
+      "title": "荷兰人过年的狠活儿：几千人一起跳进冰海，只为图个吉利",
+      "lead": "新年第一天，荷兰海牙的斯海弗宁恩海滩上，几千人一块儿往冰冷的海水里扑，场面又抖又热闹。",
+      "enSummary": "Thousands welcomed 2027 with the traditional icy New Year plunge at Scheveningen beach in The Hague, as the Netherlands' largest New Year swim returned.",
       "body": [
-        "这趟车的目的地是格鲁吉亚，乘客多半是想去邻国过个热闹跨年夜，结果在土耳其路段冲出路面，坠落约50米，造成23人死亡、25人受伤。",
-        "每逢节假日前夕，长途旅游大巴的事故新闻总会扎堆出现：山区路段、赶路行程、夜间行车、车况和司机的疲劳程度，任何一个环节松一口气，都可能是几十个家庭的年关变忌日。目前事故原因仍在调查，伤者的救治也在紧张进行。"
+        "别的国家跨年放烟花，荷兰人跨年下海。元旦当天，成千上万的人聚在斯海弗宁恩海滩，穿着泳衣、戴着橙色小帽子，倒计时一结束，就往海水里冲。",
+        "水有多冷？在欧洲靠北海的地方，元旦海水温度就是个位数。不少人扑进去三秒钟就嗷嗷叫着往回跑，也有老手淡定得很，说这叫“给自己一份新年仪式感”。",
+        "这项传统已经办了几十年，中间断过几年，今年算是热闹回归。看着一群人集体打哆嗦，还真挺解压。"
       ],
-      "impactOrdinary": "这条新闻离中国人的生活并不远：越来越多家庭选择长途大巴、包车出行或跟团游，假期赶行程时最容易忽视安全。挑车看车况、别催司机赶路、尽量避开夜间山路，这些“唠叨”其实比买保险更管用。",
-      "impactWorld": "土耳其是欧亚之间的陆路走廊，跨境旅游与货运流量大，道路安全治理一直是入盟谈判中的老话题。这类事故会推动沿线国家加强车辆年检和跨国产能协作，也提醒各方：跨境旅游的繁荣，必须先建立在能被监管的路况和车况之上。",
+      "impactOrdinary": "冬泳确实爽，但也真不是人人都能玩。有心血管基础病的人别轻易尝试，下水要有人陪，上岸赶紧擦干穿上衣服，图个开心别图个进医院。",
+      "impactWorld": "看似搞笑的集体下海，其实是一种很欧洲的生活态度：冬天的意义，不在于把一切捂热，而在于有勇气走出去，和陌生人一起打个寒战，把新的一年正式开始。",
       "sources": [
         {
-          "name": "BBC Europe",
-          "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/video/2027/01/01/thousands-take-icy-new-year-plunge-at-scheveningen-beach-in-the-netherlands"
         }
       ]
     },
@@ -394,23 +406,23 @@
       "region": "other",
       "regionLabel": "🌍 其他地区",
       "scope": "intl",
-      "category": "宏观钱包",
+      "category": "民生烟火",
       "type": "news",
-      "readMins": 1.4,
-      "date": "2027-01-01",
-      "title": "美国给进口铜加了15%过路费，你家墙里的电线先跟着紧张",
-      "lead": "新年第一天，白宫给进口铜定了个新规矩：先交15%的过路费，周五就开始收。",
-      "enSummary": "The White House has imposed a 15 percent tariff on copper imports, effective Friday, with the rate set to double to 30 percent in January 2028. Copper is a key input for wiring, plumbing, appliances and electric vehicles, so the move is likely to ripple through construction and manufacturing costs.",
+      "readMins": 1.3,
+      "date": "2027-01-02",
+      "title": "法国遭“史无前例”风暴埃里克：55万户停电，三人受伤",
+      "lead": "新年刚开头，法国就被一场叫“埃里克”的冬季风暴按了暂停键，家里灯一黑，日子立马乱套。",
+      "enSummary": "Storm Eric has left about 550,000 people without power in France, injuring three people and disrupting travel and daily life. Authorities are describing the winter storm as unprecedented.",
       "body": [
-        "按白宫的说法，这项关税周五生效，到2028年1月还要翻一倍，涨到30%。这措施针对的是铜，可铜这东西既能被用来造导弹外壳，也藏在电线和空调管里，老百姓装修房子、换台空调、买辆电动车，账本上都躲不开它。",
-        "美国自己的铜冶炼产能并不宽裕，建筑商和车企一听就皱眉：原料贵了，工期和报价都得重新算。市场的反应也很直接，贸易商忙着抢在生效前囤货，期货价格先涨为敬。"
+        "这场风暴来得很猛：强风、暴雨加降雪一起上，法国多地电力设施被吹坏，约55万户家庭一度摸黑。有人被倒下或飞来的东西弄伤，其中两人伤势较重。",
+        "对法国人来说，麻烦不只是停电。铁路、公路和航班都可能受影响，元旦假期返程的人被堵在路上，家里取暖和做饭也得临时想办法。"
       ],
-      "impactOrdinary": "在美国，装修、换空调、买电动车可能要更贵；对其他地方的人来说，全球铜价被抬高，家电和电子产品的成本也可能被带着往上走，只是传导得慢一些。",
-      "impactWorld": "关税一落下，铜的全球流向就得重新排座位：智利、秘鲁这些出口大国要另找买家，加工企业则忙着调整转口路线。近岸化、友岸化的供应链正在变成常态，世界贸易正从“哪里便宜去哪买”转向“哪里放心去哪买”，成本就摊到了每个消费者头上。",
+      "impactOrdinary": "普通人最直接的感受就是停电、交通延误和取暖受影响。冬季极端天气增多，家里备好充电宝、手电、常用药和少量食物，已经不算小题大做。",
+      "impactWorld": "风暴埃里克提醒欧洲：气候极端化正在从“新闻里的灾害”变成电网、交通和应急体系的日常压力测试。谁能把基础设施韧性做扎实，谁就能少受一点天气的脾气。",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
         }
       ]
     },
@@ -420,22 +432,22 @@
       "regionLabel": "🌍 其他地区",
       "scope": "intl",
       "category": "社会百态",
-      "type": "fun",
-      "readMins": 0.8,
-      "date": "2027-01-01",
-      "title": "尼日利亚驻联合国大使替古巴说了句话，政府赶紧补一句“不算数”",
-      "lead": "一国外交官嘴快说了一句谴责美国打古巴，结果阿布贾连忙发个通知：这不代表我们，人已经召回了。",
-      "enSummary": "Nigeria has recalled its UN ambassador after comments attributed to him condemned US strikes on Cuba, with Abuja moving quickly to distance itself from the remarks. It is a neat illustration of how carefully middle powers must tread between rival blocs.",
+      "type": "news",
+      "readMins": 1.2,
+      "date": "2027-01-02",
+      "title": "克什米尔村民徒手挖雪救人：信号断了、路也断了，只能靠自己",
+      "lead": "雪崩压下来以后，等来的不是救援车，而是村民自己拿着铁锹和双手，在雪里挖了好几天。",
+      "enSummary": "Villagers in Kashmir told the BBC they dug for avalanche survivors for days on their own after mobile networks went down and roads were blocked. Their story highlights how remote communities are often the first and only rescuers.",
       "body": [
-        "这位大使在联合国场合替古巴说了句不平的话，按说立场挺清楚，可本国政府不认这个账，直接把人召回，还强调那些话不是官方态度。外交场合一句话，能在国内变成一道难题。",
-        "网友的调侃挺到位：大使的考核指标是嘴快，外交部的考核指标是收嘴。夹在大国中间的国家，说话得反复掂量。"
+        "当地村民说，雪崩发生后，手机信号没了，道路也被大雪和塌方堵住，外面的救援一时进不来。等不了，大家就自己组织起来，在雪堆里一点点找人。",
+        "这种“先自救”的场景听着揪心，也很现实：山区冬季交通和通信一断，村庄就像被按了静音键。村民的坚持救的是人，也暴露出偏远地区应急保障的短板。"
       ],
-      "impactOrdinary": "这样半开玩笑、半带真话的周旋，恰恰是小国自保的日常；普通人也许只会刷到一条新闻，背后却是面子、贸易和援助的算计。",
-      "impactWorld": "美国对古巴动手后，许多中小国家不想选边站队，都宁可保持低调。尼日利亚这次撤回大使，恰恰说明全球南方在压力下正在重新寻找自己的回旋余地。",
+      "impactOrdinary": "对住在山区或冬季多雪地区的人来说，这场雪崩是一记提醒：暴雪天别轻易进山，家里和车上要备好保暖物资、饮水、照明和离线联系方式。",
+      "impactWorld": "克什米尔的雪崩救援说明，灾害治理不能只看大城市。边境山区、偏远村落的道路和通信韧性，往往决定灾难发生后的生死时速，也考验地方治理是“纸面预案”还是“真能到场”。",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss"
+          "name": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -444,23 +456,23 @@
       "region": "other",
       "regionLabel": "🌍 其他地区",
       "scope": "intl",
-      "category": "民生烟火",
-      "type": "news",
-      "readMins": 1.2,
-      "date": "2027-01-01",
-      "title": "肯尼亚难民营的粮仓见底了，六十二万人的饭碗悬空",
-      "lead": "新年钟声刚敲过，肯尼亚难民营里的饭票却可能要停：援助资金断了档。",
-      "enSummary": "More than 625,000 refugees in Kenya risk losing food assistance as donor funding runs short. Aid agencies warn that cuts are hitting the most vulnerable people at the worst possible time.",
+      "category": "文化跨界",
+      "type": "fun",
+      "readMins": 0.7,
+      "date": "2027-01-02",
+      "title": "布莱顿对曼联：英超“黑马”想冲冠，曼联忙着续命",
+      "lead": "周末看球的朋友注意了，这场不只是普通三分之战，一边想搞大新闻，一边怕再出洋相。",
+      "enSummary": "Brighton host Manchester United with the home side eyeing a surprise title challenge and United hoping to build on consecutive Premier League wins. It is a clash of momentum, expectation and bragging rights.",
       "body": [
-        "联合国机构和援救组织说，资金缺口一拉大，超过62.5万难民就可能领不到口粮。这些人里不少是从周边冲突地区一路逃过来的，本来就没什么积蓄，吃饭全靠那点配额。",
-        "受影响的不只是数字，还有家庭、孩子和老人。援助机构四处喊话，希望各国赶紧把钱补上；可西方多国预算吃紧，援助的“钱袋子”正经历史上少见的一轮收紧。"
+        "布莱顿这赛季有点“黑马成精”的意思，踢得敢想敢冲，甚至瞄着意外的争冠剧本。曼联这边则是刚连赢两场，急着证明自己不是“回光返照”。",
+        "说白了，这就是一场情绪值拉满的比赛：布莱顿想告诉全世界“小球队也能有大梦想”，曼联则想告诉球迷“别急着关电视”。"
       ],
-      "impactOrdinary": "对于难民营里的人来说，断粮意味着口粮减半、孩子饿着肚子上学；对于捐钱捐物的普通人来说，这也在提醒大家：国际援助是一条很长的链条，只要其中某一环断了，另一端就会出问题。",
-      "impactWorld": "当富裕国家的财政压力被转到对外援助的预算削减上，全球人道主义体系的可靠性就被画上了一个问号。难民的温饱问题，也正越来越多地成为地区安全与政治讨论的一部分。",
+      "impactOrdinary": "对普通球迷来说，最实在的影响是周末安排：酒吧座位要早订，熬夜看球要备好零食，赢了可以在群里吹一天，输了就得默默关掉消息提醒。",
+      "impactWorld": "英超早就不只是英国国内的联赛，而是一门全球文化生意。像布莱顿这样的中小俱乐部能冲进争冠叙事，说明足球的全球吸引力不只靠豪门，也靠“草根逆袭”的故事持续供血。",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
+          "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
         }
       ]
     },
@@ -469,24 +481,24 @@
       "region": "cn",
       "regionLabel": "🇨🇳 国内",
       "scope": "domestic",
-      "category": "文化跨界",
+      "category": "宏观钱包",
       "type": "deep",
       "readMins": 2.5,
-      "date": "2027-01-01",
-      "title": "浦东机场老外扎堆：1340万人次，占比创历史新高",
-      "lead": "上海浦东机场去年出入境3770万人次，其中老外1340万，同比涨了21%，占比刷出新纪录。",
-      "enSummary": "Shanghai Pudong International Airport handled 37.7 million inbound and outbound passengers in 2026, including 13.4 million foreign nationals, up 21 percent year on year and a record share. The numbers show China's busiest air gateway is also becoming a busier people-to-people doorway.",
+      "date": "2027-01-02",
+      "title": "消费贷贴息续上了：最长贴一年，去年签过协议的不用重签",
+      "lead": "新年第一天，工行、农行、中行等几家大银行齐刷刷发公告：个人消费贷和信用卡分期的财政贴息接着给，年化贴1个百分点，最长贴一年。",
+      "enSummary": "China has extended its fiscal interest subsidy on consumer loans and credit card installments for another year, with several major banks publishing detailed rules on January 1. Eligible borrowers get an interest rate subsidy of one percentage point for up to a year, and existing agreement holders do not need to sign again.",
       "body": [
-        "浦东机场2026年出入境人员总量突破3770万人次，连续24年排在全国空港口岸第一。更扎眼的是外籍人员：全年1340万人次，同比增长21%，占口岸出入境人员的比例创下历史新高。说白了，机场不只是中国人的出发地和回家路，也越来越像世界各地朋友来中国的“第一站客厅”。",
-        "这个变化不是凭空来的。航线恢复、免签政策扩容、国际展会和文化交流回暖，都在把客流往这里聚。对机场来说，压力是实打实的：边检通道要快，标识要清楚，支付、通信、打车这些落地体验也得跟上；对城市来说，外籍面孔多起来，餐厅、酒店、会展、翻译、文旅服务就都有了新生意。",
-        "当然，纪录背后也有新课题。人多了，服务要更细，国际航班和国内中转要更顺，外国游客从“落地”到“玩起来”不能卡在最后几公里。浦东这张成绩单，既是开放的温度计，也是下一轮服务升级的起跑线。"
+        "先把事儿说明白：从1月1日起，居民申请个人消费贷款、办信用卡分期，只要消费符合贴息条件，就能享受最长1年的财政贴息，贴息比例是年化1个百分点。个人消费贷在内的4类贷款都在延续名单里。最省心的一点是——去年已经签过贴息服务协议的，不用再跑一趟银行重新签。",
+        "这笔账其实好算。打个比方，借10万元用一年，按年化1个百分点的贴息粗算，大约能少掏1000元利息。具体能省多少，还得看你选的银行、期限和消费用途，各家细则不完全一样。要提醒一句：这是财政贴息，不是免息，更不是白送钱，别为了“有补贴”去借本来不需要的钱。",
+        "政策为什么接着给？说白了，就是想让居民敢消费、愿消费。装修、换家电、买辆代步车，这类实打实的花销最吃这一口。财政出一点、银行让一点、老百姓省一点，循环就转起来了。"
       ],
-      "impactOrdinary": "普通人最直接的感受，是机场里外语更多了、国际航班选择更丰富了。做餐饮、酒店、导游、翻译、网约车和跨境服务的人，可能迎来更多订单；出国旅行、接机送机、国际中转也会更方便。",
-      "impactWorld": "外籍人员占比创新高，说明中国与世界的民间往来正在加速恢复。对全球而言，一个更忙碌的浦东机场不仅是航空枢纽，也是观察中国开放成色、供应链联系和人员交流温度的窗口。",
+      "impactOrdinary": "家里正好要装修、换空调冰箱、给孩子置办大件，这一年里走消费贷或信用卡分期，利息能少一截；但记住贴息只帮你省钱，不帮你还钱，量力而行最要紧。",
+      "impactWorld": "内需是中国经济最稳的压舱石。用财政贴息去撬动居民消费，等于给全球市场吃了一颗定心丸——中国消费者愿意买，从东南亚水果、日韩化妆品到欧洲奢侈品，都有得生意做。",
       "sources": [
         {
-          "name": "中新网时政",
-          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758375.shtml"
+          "name": "中新网财经",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758830.shtml"
         }
       ]
     },
@@ -495,23 +507,23 @@
       "region": "cn",
       "regionLabel": "🇨🇳 国内",
       "scope": "domestic",
-      "category": "民生烟火",
+      "category": "硬核科技",
       "type": "news",
-      "readMins": 1.2,
-      "date": "2027-01-01",
-      "title": "一小时海上公交火了：泉金航线客流创新高",
-      "lead": "泉州到金门这条“海上公交”，2026年拉了11.87万多人次，复航3年来最热闹。",
-      "enSummary": "The Quanzhou-Jinmen passenger route carried more than 118,700 travelers in 2026, the highest since it resumed service in February 2023. The roughly one-hour sea link has become a regular bridge for cross-strait visits.",
+      "readMins": 1.5,
+      "date": "2027-01-02",
+      "title": "长春把网铺上天：地面、低空、太空三层一起织",
+      "lead": "长春的新一代通信网迭代成型，路子很实在：地面打底、低空补盲、太空兜底，三层一起上。",
+      "enSummary": "Changchun has taken its next-generation communication network to a new stage, with a three-layer layout covering ground, low-altitude airspace and space. The city-level network upgrade is being watched as a testbed for China's low-altitude economy.",
       "body": [
-        "福建泉州边检站1月1日透露，2026年泉金客运航线出入境旅客达到11.87万余人次，创下2023年2月复航以来新高。航程大约1小时，大家爱叫它“海上公交”，串门、探亲、旅游、做买卖，都靠它来回跑。",
-        "两岸同胞常态化往来，最怕的是路不顺、船不便。这条航线客流往上走，说明需求是真的在恢复。对泉州来说，码头不只是交通点，也是台胞台商落地后的第一张城市名片，通关效率、接驳交通、行李服务都得跟上。"
+        "这套网怎么个三层法？地面是熟悉的基站和光纤，负责日常流量的大头；低空那一层专门伺候无人机、低空飞行器这类新玩家；最上面还有卫星兜底，地面和低空都够不着的地方，就靠天上来接。",
+        "一层一层叠上去，好处是信号不再有“死角”。城市里楼缝、山区里沟谷、海上作业点，过去最难办的覆盖问题，有了更多解法。"
       ],
-      "impactOrdinary": "对沿线家庭来说，探亲祭祖、短途旅游多了一条省时选择；对泉州做餐饮、住宿、伴手礼的小店来说，客流就是烟火气。普通人也能感受到，两岸往来正在从“少数人的事”变成更日常的生活。",
-      "impactWorld": "一条小时级海上航线看似不大，却是两岸民间交流韧性的缩影。人员往来越密，信息差越小，经济与文化的连接也越难被切断。",
+      "impactOrdinary": "以后偏远山区、海上、林区的信号可能更稳当，无人机送药送快递、应急救援这些事，也更容易落到实处。",
+      "impactWorld": "低空经济是下一轮产业竞赛的赛道，谁先把通信底座铺好，谁就掌握了入场券。中国在“三层通吃”上的提前布局，等于给自己的无人机和低空产业修好了路。",
       "sources": [
         {
-          "name": "中新网时政",
-          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758376.shtml"
+          "name": "中新网财经",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758859.shtml"
         }
       ]
     },
@@ -520,23 +532,23 @@
       "region": "cn",
       "regionLabel": "🇨🇳 国内",
       "scope": "domestic",
-      "category": "民生烟火",
+      "category": "贸易博弈",
       "type": "news",
-      "readMins": 1.2,
-      "date": "2027-01-01",
-      "title": "宜昌到恩施少跑一半路：宜来高速全线贯通",
-      "lead": "湖北宜来高速宜昌段元旦零点通车，宜昌到恩施从3个多小时缩到约1.5小时。",
-      "enSummary": "The Yichang section of the Yidu-LaiFeng expressway opened at midnight on January 1, completing the 187.7-kilometer route. Travel time from Yichang to Enshi is cut from over three hours to about 1.5 hours, benefiting some 300,000 residents along the line.",
+      "readMins": 1.0,
+      "date": "2027-01-02",
+      "title": "早上7点，一架货机从鄂州起飞，直飞迪拜",
+      "lead": "亚洲最大专业货运机场——湖北鄂州花湖国际机场，1月2日开出直飞迪拜的货运航线，满载起飞。",
+      "enSummary": "A fully loaded cargo flight left Hubei's Ezhou Huahu International Airport on January 2 for Dubai, opening a direct freight route between Asia's largest dedicated cargo airport and the Gulf hub.",
       "body": [
-        "由湖北交投集团投资、中交二航局参建的宜来高速宜昌段正式通车后，和已通车的宣鹤段、鹤峰东段接上，全长187.7公里的宜都至来凤高速实现全线贯通。宜昌至恩施车程从3个多小时缩短到约1.5小时，沪渝高速鄂西段的通行压力也能分走一部分。",
-        "别小看这1个多小时。沿线30万民众出门看病、上学、赶集、做生意，时间成本都实打实往下掉；山里的茶叶、腊肉、民宿和风景，也更容易被外面的人看见。高速不是终点，服务区、连接线、冬季保通这些细节，才决定这条路好不好用。"
+        "1月2日7时许，一架满载货物的航班从鄂州花湖国际机场起飞，目的地是阿联酋迪拜的阿勒马克图姆机场，标志着“鄂州—阿联酋迪拜”国际货运航线正式开通。",
+        "花湖机场是亚洲最大的专业货运机场，主打的就是“货”。这条线一通，中部地区的制造品和跨境电商包裹，飞中东就多了一条直路。"
       ],
-      "impactOrdinary": "宜昌和恩施之间走亲访友、周末旅游、就医办事更方便，货车司机也能少堵一段。对沿线农户和小商户来说，路通了，客人来得快，货出去得也快。",
-      "impactWorld": "中西部的交通短板补上一块，山区与城市群的连接更紧。对中国经济版图来说，这类高速把旅游、农产品和劳动力流动接到更大的市场上，也让区域发展更均衡。",
+      "impactOrdinary": "湖北及周边产的电子产品、服装、小商品，走空运去中东更快了；反过来，中东的特产和海淘件，也可能更快飞到家门口。",
+      "impactWorld": "迪拜是中东的转口枢纽，这条航线把中国内陆腹地和海湾市场直接连了起来，是“一带一路”空中走廊上又一块实在的砖。",
       "sources": [
         {
           "name": "中新网时政",
-          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758370.shtml"
+          "url": "https://www.chinanews.com.cn/ydyl/2027/01-02/10758887.shtml"
         }
       ]
     },
@@ -545,23 +557,23 @@
       "region": "cn",
       "regionLabel": "🇨🇳 国内",
       "scope": "domestic",
-      "category": "社会百态",
+      "category": "生态奇趣",
       "type": "fun",
       "readMins": 0.8,
-      "date": "2027-01-01",
-      "title": "元旦去佘山登高：4800人一起“爬”进2027",
-      "lead": "新年第一天，上海佘山不睡懒觉，4800名市民游客一起登高祈福。",
-      "enSummary": "The 21st Shanghai Sheshan New Year climbing event drew 4,800 residents and visitors on January 1, 2027. The traditional hike combines exercise, blessing and a bit of New Year ritual.",
+      "date": "2027-01-02",
+      "title": "台胞在厦门同安种出一株“发光草”，农业也能玩新花样",
+      "lead": "一位台胞扎根厦门同安，靠一株会“发光”的草，走起了一条农业新赛道。",
+      "enSummary": "A Taiwan compatriot based in Tong'an, Xiamen, is betting on a luminous plant to explore a new niche in agriculture. The project blends cross-strait farming know-how with a quirky, eye-catching product.",
       "body": [
-        "2027年1月1日，第二十一届上海佘山元旦登高活动如约举行，主题是“来上海之根，登沪上之巅”，4800名市民游客齐聚佘山，用登高祈福打开新年第一天。",
-        "登高这事很妙：不拼装备，不拼门票，拼的是一口气和好彩头。有人图锻炼，有人图仪式感，也有人就想在新年第一缕风里许个愿。对一座超大城市来说，这种接地气的集体活动，比烟花更耐看。"
+        "这株草一亮相就成了话题。它不是靠彩灯照出来的效果，而是本身带着“发光”这个卖点，摆在花盆里、做成小盆栽，都挺抓眼球。",
+        "台胞把台湾精致农业的那套理念带到同安，配上大陆的土地和消费市场，先做小批量试水，再看能不能做成特色单品。农业不一定非得拼规模，找准一个别人没做过的点，也能站住脚。"
       ],
-      "impactOrdinary": "新年想找点仪式感，不一定非得出远门。爬个山、出出汗、拍张照，顺便把“新年要健康”的flag立住，普通人也能轻松参与。",
-      "impactWorld": "国际大都市不只有金融和摩天楼，也有自己的山、自己的年俗。佘山登高让世界看到，中国城市的软实力，很多时候藏在这些不起眼的市民活动里。",
+      "impactOrdinary": "厦门同安多了个能去打卡看看的地方，将来要是量产了，家里阳台上或许也能养一盆这种“会亮”的草。",
+      "impactWorld": "两岸农业的融合，往往就藏在这种不起眼的试验田里。一个特色小品类跑通了，就是一条乡村振兴的新路子，也说明大陆市场对新鲜玩意的接纳度相当高。",
       "sources": [
         {
           "name": "中新网时政",
-          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758368.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2027/01-02/10758888.shtml"
         }
       ]
     },
@@ -572,21 +584,21 @@
       "scope": "domestic",
       "category": "宏观钱包",
       "type": "news",
-      "readMins": 1.0,
-      "date": "2027-01-01",
-      "title": "元旦第一天，全国铁路预计送客1888万人次",
-      "lead": "元旦假期第一天，全国铁路预计发送旅客1888万人次，车站又热闹起来了。",
-      "enSummary": "China's national railway network is expected to carry 18.88 million passengers on the first day of the 2027 New Year holiday. The figure reflects a strong holiday travel rush and busy station operations.",
+      "readMins": 1.2,
+      "date": "2027-01-02",
+      "title": "国际美妆进中国多了一条快车道，海南先试两年",
+      "lead": "从2027年1月1日起，海南自贸港开始为期两年的优化离岛免税进口化妆品注册备案试点，国际美妆品牌进中国多了条新路。",
+      "enSummary": "Hainan's free trade port has launched a two-year pilot to streamline registration and filing for imported cosmetics sold under the offshore duty-free scheme. Industry players see it as a fresh channel for global beauty brands entering China.",
       "body": [
-        "元旦假期第一天，不少人踏上旅途。全国铁路预计发送旅客1888万人次，探亲、旅游、短途周边游挤在一起，车站的广播、行李箱轮子和排队队伍，构成新年第一波热闹。",
-        "客流上来，考验的是运力调度：加开临客、重联动车、优化安检和换乘，哪一环慢了都会堵。对普通人来说，最关心的还是票好不好买、车准不准点、夜里到站有没有接驳。"
+        "这次试点落在离岛免税进口化妆品上，属地为海南自贸港，期限两年。别小看这一步，化妆品备案过去流程细、周期长，优化之后，新品落地的节奏就能快起来。",
+        "业内人士的说法很直白：这既是给国际美妆品牌进入中国市场开的“新门”，也释放出海南加速培育首发经济的信号——新品、首店、首发，谁抢到先手谁受益。"
       ],
-      "impactOrdinary": "元旦出门的人，要提前看好车次和候车时间；热门线路票紧，别卡点出门。对沿线餐饮、酒店、景区来说，1888万人次就是实打实的假期生意。",
-      "impactWorld": "大规模假期流动，是中国内需活力最直观的体温计。铁路网把人、消费和机会快速送到各地，也让世界看到中国交通基础设施的调度能力。",
+      "impactOrdinary": "以后去海南逛免税店，海外新牌子、新单品可能更快上架，想买首发款的不用再等代购。",
+      "impactWorld": "化妆品备案这种小切口的制度创新，其实是制度型开放的试金石。中国用规则便利争取全球消费品首发，海南正从旅游购物岛变成消费开放的探路者。",
       "sources": [
         {
-          "name": "中新网时政",
-          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758374.shtml"
+          "name": "中新网财经",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml"
         }
       ]
     },
@@ -595,24 +607,23 @@
       "region": "cn",
       "regionLabel": "🇨🇳 国内",
       "scope": "domestic",
-      "category": "贸易博弈",
-      "type": "news",
-      "readMins": 1.3,
-      "date": "2027-01-01",
-      "title": "厦门给民营经济撑腰：明确鼓励深化对台合作",
-      "lead": "厦门元旦起施行民营经济促进条例，鼓励民企和台湾地区在制造、农业、电商、文创上多合作。",
-      "enSummary": "Xiamen's new regulation on promoting the private economy took effect on January 1, 2027. It encourages private firms to deepen cooperation with Taiwan in advanced manufacturing, boutique agriculture, cross-border e-commerce and Minnan cultural creativity, and supports Taiwanese tech talent to work and start businesses in Xiamen.",
+      "category": "硬核科技",
+      "type": "fun",
+      "readMins": 0.9,
+      "date": "2027-01-02",
+      "title": "海口喊出“修全球飞机”，保税区扩区开工腾地方",
+      "lead": "海口空港综合保税区扩区建设项目1月1日开工，专门给“修全球飞机”这门生意腾出更大空间。",
+      "enSummary": "A zone-expansion project at Haikou's airport comprehensive bonded area broke ground on January 1, creating more room for bonded aircraft maintenance and aviation material trade. The move bolsters Haikou's push to become a global aircraft repair hub.",
       "body": [
-        "《厦门经济特区民营经济促进条例》2027年1月1日起施行。条例明确鼓励民营经济组织与台湾地区高等院校、科研机构、企业在先进制造、精致农业、跨境电商、闽南文创等领域深化合作，并支持台湾地区科技人才在厦就业创业。",
-        "这背后是厦门的老优势：离台湾近、民营经济活、闽南文化亲。把对台合作写进促进民营经济的法规，等于给企业一个更稳定的预期——不是喊口号，而是告诉做制造、做农业、做电商、做文创的人，可以往哪些方向使劲。",
-        "当然，政策落地还要看细节：台企台青办事顺不顺、融资难不难、知识产权能不能护住、人才服务跟不跟得上。条例是起跑枪，后面跑得稳不稳，还得看营商环境这双鞋合不合脚。"
+        "扩区是为了给保税维修、航材贸易这些业态提供载体。说白了，飞机修得好不好是技术问题，能不能规模化修是全球飞机都飞来的关键，场地得跟上。",
+        "“修全球飞机”这四个字挺有意思：一架外航的飞机飞到海口做检修，零件免税进来，修完再飞走，这门生意拼的是技术、走的是政策便利。"
       ],
-      "impactOrdinary": "对厦门小老板和创业者来说，多了一个明确的政策信号：对台合作不是虚的，先进制造、农业、电商、文创都有机会。台青如果考虑来厦门就业创业，也能看到更具体的支持方向。",
-      "impactWorld": "在两岸关系复杂的时候，地方用法规把经济合作和人才交流固定下来，传递的是民间联结不断线的信号。对全球产业链来说，厦门的制度型开放也有助于稳定台海周边的经贸预期。",
+      "impactOrdinary": "飞机维修是实打实的技术活，会把一批机务、技工、航材物流的岗位带到本地；产业链长了，周边配套也能跟着活。",
+      "impactWorld": "全球航空维修是块大蛋糕，海南把保税维修做成产业集群，是把自贸港的政策优势用在了刀刃上，也让全球航司多了一个性价比不错的检修选项。",
       "sources": [
         {
           "name": "中新网财经",
-          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758362.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758857.shtml"
         }
       ]
     }
@@ -620,42 +631,42 @@
   "polls": [
     {
       "id": "poll1",
-      "question": "新年想捡回个老爱好，你打算从哪下手？",
+      "question": "新年计划又没坚持住，你的第一反应是？",
       "options": [
         {
           "id": "a",
-          "label": "先动四个小手脚，别立大flag",
-          "baseVotes": 48
+          "label": "重新立一个，屡败屡战",
+          "baseVotes": 42
         },
         {
           "id": "b",
-          "label": "直接上大计划，痛快一回",
-          "baseVotes": 27
+          "label": "先躺会儿，明年再说",
+          "baseVotes": 36
         },
         {
           "id": "c",
-          "label": "爱好先放一放，躺平也算",
-          "baseVotes": 25
+          "label": "其实我压根没立过",
+          "baseVotes": 22
         }
       ]
     },
     {
       "id": "poll2",
-      "question": "AI已经绕不开，你最想让它先替你干啥？",
+      "question": "手机刷到停不下来，你打算怎么抢回主动权？",
       "options": [
         {
           "id": "a",
-          "label": "写报表回邮件，少加班",
-          "baseVotes": 53
+          "label": "设个闹钟，到点就放下",
+          "baseVotes": 51
         },
         {
           "id": "b",
-          "label": "陪着说话解闷，图个乐",
-          "baseVotes": 29
+          "label": "干脆删App，狠一把",
+          "baseVotes": 31
         },
         {
           "id": "c",
-          "label": "先别碰，我还想自己动手",
+          "label": "算了，先刷完这条再说",
           "baseVotes": 18
         }
       ]
